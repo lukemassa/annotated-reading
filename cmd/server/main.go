@@ -8,25 +8,22 @@ import (
 	"net/http"
 	"os"
 	"path/filepath"
+	"strings"
 )
 
 const parsedTextDir = "text/parsed"
 
-type library struct {
-	works []work
-}
-
 type work struct {
-	id    string
-	title string
+	ID    string `json:"id"`
+	Title string `json:"title"`
 }
 
 type metadata struct {
 	Title string
 }
 
-func newLibrary() (*library, error) {
-	var works []work
+func readLibrary() ([]work, error) {
+	works := make([]work, 0)
 	dirs, err := os.ReadDir(parsedTextDir)
 	if err != nil {
 		return nil, err
@@ -45,23 +42,19 @@ func newLibrary() (*library, error) {
 
 		works = append(works,
 			work{
-				id:    id,
-				title: m.Title,
+				ID:    id,
+				Title: m.Title,
 			},
 		)
 	}
-	return &library{
-		works: works,
-	}, nil
-
+	return works, nil
 }
 
-func (l *library) handleContent(w http.ResponseWriter, r *http.Request) {
-	id := r.PathValue("id")
-	if !l.hasWork(id) {
-		http.NotFound(w, r)
+func handleContent(w http.ResponseWriter, r *http.Request) {
+	if !checkWork(w, r) {
 		return
 	}
+	id := r.PathValue("id")
 	f, err := os.Open(filepath.Join(parsedTextDir, id, "content.json"))
 	if err != nil {
 		http.Error(w, "Failed to open file", http.StatusInternalServerError)
@@ -76,35 +69,44 @@ func (l *library) handleContent(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
-func (l *library) handleTexts(w http.ResponseWriter, r *http.Request) {
-	type text struct {
-		ID    string `json:"id"`
-		Title string `json:"title"`
+func handleTexts(w http.ResponseWriter, r *http.Request) {
+	works, err := readLibrary()
+	if err != nil {
+		log.Printf("Failed to load library: %v", err)
+		http.Error(w, "Failed to load library", http.StatusInternalServerError)
+		return
 	}
-
-	texts := make([]text, 0, len(l.works))
-	for _, work := range l.works {
-		texts = append(texts, text{ID: work.id, Title: work.title})
-	}
-
 	w.Header().Set("Content-Type", "application/json")
-	if err := json.NewEncoder(w).Encode(texts); err != nil {
+	if err := json.NewEncoder(w).Encode(works); err != nil {
 		log.Printf("Failed to write response: %v", err)
 	}
 }
 
-func (l *library) hasWork(id string) bool {
-	for _, work := range l.works {
-		if work.id == id {
-			return true
-		}
+func checkWork(w http.ResponseWriter, r *http.Request) bool {
+	id := r.PathValue("id")
+	if id == "" || id == "." || id == ".." || strings.ContainsAny(id, "/\\") {
+		http.NotFound(w, r)
+		return false
 	}
-	return false
+	info, err := os.Stat(filepath.Join(parsedTextDir, id))
+	if os.IsNotExist(err) {
+		http.NotFound(w, r)
+		return false
+	}
+	if err != nil {
+		log.Printf("Failed to check work %s: %v", id, err)
+		http.Error(w, "Failed to check work", http.StatusInternalServerError)
+		return false
+	}
+	if !info.IsDir() {
+		http.NotFound(w, r)
+		return false
+	}
+	return true
 }
 
-func (l *library) handleReader(w http.ResponseWriter, r *http.Request) {
-	if !l.hasWork(r.PathValue("id")) {
-		http.NotFound(w, r)
+func handleReader(w http.ResponseWriter, r *http.Request) {
+	if !checkWork(w, r) {
 		return
 	}
 	http.ServeFile(w, r, "static/reader.html")
@@ -113,16 +115,11 @@ func (l *library) handleReader(w http.ResponseWriter, r *http.Request) {
 func main() {
 	addr := ":8080"
 
-	l, err := newLibrary()
-	if err != nil {
-		log.Fatal(err)
-	}
-
 	mux := http.NewServeMux()
 	mux.Handle("/", http.FileServer(http.Dir("static")))
-	mux.HandleFunc("GET /texts/{id}", l.handleReader)
-	mux.HandleFunc("GET /api/texts/{id}/content", l.handleContent)
-	mux.HandleFunc("GET /api/texts", l.handleTexts)
+	mux.HandleFunc("GET /texts/{id}", handleReader)
+	mux.HandleFunc("GET /api/texts/{id}/content", handleContent)
+	mux.HandleFunc("GET /api/texts", handleTexts)
 
 	log.Printf("Listening on %s", addr)
 	log.Fatal(http.ListenAndServe(addr, mux))

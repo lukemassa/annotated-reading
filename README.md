@@ -12,7 +12,8 @@ go run ./cmd/server
 ```
 
 Open `http://localhost:8080` for the library. Each title links to `/texts/{id}`.
-The server loads the library on startup; restart it after adding works.
+The listing endpoint reads the catalog from disk on each request; reader and
+content requests check only the requested work directory. Refresh the library page to see newly added works; no server restart is needed.
 
 ## Annotating texts
 
