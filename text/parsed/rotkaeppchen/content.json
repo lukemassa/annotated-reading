@@ -1,0 +1,6119 @@
+[
+    {
+        "text": "Es war einmal ",
+        "dictionary": "es war einmal",
+        "meaning": "once upon a time"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "kleine ",
+        "dictionary": "klein",
+        "meaning": "small"
+    },
+    {
+        "text": "süße ",
+        "dictionary": "süß",
+        "meaning": "sweet"
+    },
+    {
+        "text": "Dirne, ",
+        "dictionary": "die Dirne",
+        "meaning": "girl"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "her"
+    },
+    {
+        "text": "hatte ",
+        "dictionary": "liebhaben",
+        "meaning": "loved"
+    },
+    {
+        "text": "jedermann ",
+        "dictionary": "jedermann",
+        "meaning": "everyone"
+    },
+    {
+        "text": "lieb, ",
+        "included_in": -2
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "who"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "nur ",
+        "dictionary": "nur",
+        "meaning": "only"
+    },
+    {
+        "text": "ansah, ",
+        "dictionary": "ansehen",
+        "meaning": "looked at"
+    },
+    {
+        "text": "am allerliebsten ",
+        "dictionary": "am allerliebsten",
+        "meaning": "most of all"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "ihre ",
+        "dictionary": "ihr",
+        "meaning": "her"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "she"
+    },
+    {
+        "text": "wußte ",
+        "dictionary": "wissen",
+        "meaning": "knew"
+    },
+    {
+        "text": "gar ",
+        "dictionary": "gar",
+        "meaning": "at all"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "was ",
+        "dictionary": "was",
+        "meaning": "what"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "alles ",
+        "dictionary": "alles",
+        "meaning": "everything"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Kinde ",
+        "dictionary": "das Kind",
+        "meaning": "child"
+    },
+    {
+        "text": "geben ",
+        "dictionary": "geben",
+        "meaning": "give"
+    },
+    {
+        "text": "sollte. ",
+        "dictionary": "sollen",
+        "meaning": "should"
+    },
+    {
+        "text": "Einmal ",
+        "dictionary": "einmal",
+        "meaning": "once"
+    },
+    {
+        "text": "schenkte ",
+        "dictionary": "schenken",
+        "meaning": "gave as a gift"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "to her"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "Käppchen ",
+        "dictionary": "das Käppchen",
+        "meaning": "little cap"
+    },
+    {
+        "text": "von ",
+        "dictionary": "von",
+        "meaning": "of"
+    },
+    {
+        "text": "rothem ",
+        "dictionary": "rot",
+        "meaning": "red"
+    },
+    {
+        "text": "Sammet, ",
+        "dictionary": "der Samt",
+        "meaning": "velvet"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "weil ",
+        "dictionary": "weil",
+        "meaning": "because"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "her"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "it"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "wohl stand, ",
+        "dictionary": "wohlstehen",
+        "meaning": "suited her"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "nichts ",
+        "dictionary": "nichts",
+        "meaning": "nothing"
+    },
+    {
+        "text": "anders ",
+        "dictionary": "anders",
+        "meaning": "otherwise"
+    },
+    {
+        "text": "mehr ",
+        "dictionary": "mehr",
+        "meaning": "more"
+    },
+    {
+        "text": "tragen ",
+        "dictionary": "tragen",
+        "meaning": "wear"
+    },
+    {
+        "text": "wollte, ",
+        "dictionary": "wollen",
+        "meaning": "wanted"
+    },
+    {
+        "text": "hieß ",
+        "dictionary": "heißen",
+        "meaning": "was called"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "nur ",
+        "dictionary": "nur",
+        "meaning": "only"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Rothkäppchen. ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "Eines Tages ",
+        "dictionary": "eines Tages",
+        "meaning": "one day"
+    },
+    {
+        "text": "sprach ",
+        "dictionary": "sprechen",
+        "meaning": "said"
+    },
+    {
+        "text": "seine ",
+        "dictionary": "sein",
+        "meaning": "her"
+    },
+    {
+        "text": "Mutter ",
+        "dictionary": "die Mutter",
+        "meaning": "mother"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "her"
+    },
+    {
+        "text": "„komm, ",
+        "dictionary": "kommen",
+        "meaning": "come"
+    },
+    {
+        "text": "Rothkäppchen, ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "here"
+    },
+    {
+        "text": "hast ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "Stück ",
+        "dictionary": "das Stück",
+        "meaning": "little way"
+    },
+    {
+        "text": "Kuchen ",
+        "dictionary": "der Kuchen",
+        "meaning": "cake"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "Flasche ",
+        "dictionary": "die Flasche",
+        "meaning": "bottle"
+    },
+    {
+        "text": "Wein, ",
+        "dictionary": "der Wein",
+        "meaning": "wine"
+    },
+    {
+        "text": "bring ",
+        "dictionary": "hinausbringen",
+        "meaning": "take out"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "it"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "hinaus; ",
+        "included_in": -4
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "ist ",
+        "dictionary": "sein",
+        "meaning": "is"
+    },
+    {
+        "text": "krank ",
+        "dictionary": "krank",
+        "meaning": "ill"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "schwach ",
+        "dictionary": "schwach",
+        "meaning": "weak"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wird ",
+        "dictionary": "werden",
+        "meaning": "will"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "daran ",
+        "dictionary": "daran",
+        "meaning": "with it"
+    },
+    {
+        "text": "laben. ",
+        "dictionary": "sich laben",
+        "meaning": "refresh herself"
+    },
+    {
+        "text": "Mach ",
+        "dictionary": "sich aufmachen",
+        "meaning": "set off"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "auf ",
+        "included_in": -2
+    },
+    {
+        "text": "bevor ",
+        "dictionary": "bevor",
+        "meaning": "before"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "heiß ",
+        "dictionary": "heiß",
+        "meaning": "hot"
+    },
+    {
+        "text": "wird, ",
+        "dictionary": "werden",
+        "meaning": "gets"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wenn ",
+        "dictionary": "wenn",
+        "meaning": "if"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "hinaus ",
+        "dictionary": "hinauskommen",
+        "meaning": "go out"
+    },
+    {
+        "text": "kommst, ",
+        "included_in": -1
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "geh ",
+        "dictionary": "gehen",
+        "meaning": "go"
+    },
+    {
+        "text": "hübsch ",
+        "dictionary": "hübsch",
+        "meaning": "pretty"
+    },
+    {
+        "text": "sittsam ",
+        "dictionary": "sittsam",
+        "meaning": "properly"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "lauf ",
+        "dictionary": "ablaufen",
+        "meaning": "stray from"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "vom ",
+        "dictionary": "von dem",
+        "meaning": "from the"
+    },
+    {
+        "text": "Weg ",
+        "dictionary": "der Weg",
+        "meaning": "path"
+    },
+    {
+        "text": "ab, ",
+        "included_in": -4
+    },
+    {
+        "text": "sonst ",
+        "dictionary": "sonst",
+        "meaning": "otherwise"
+    },
+    {
+        "text": "fällst ",
+        "dictionary": "fallen",
+        "meaning": "fall"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "zerbrichst ",
+        "dictionary": "zerbrechen",
+        "meaning": "break"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Glas ",
+        "dictionary": "das Glas",
+        "meaning": "glass bottle"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "hat ",
+        "dictionary": "haben",
+        "meaning": "has"
+    },
+    {
+        "text": "nichts. ",
+        "dictionary": "nichts",
+        "meaning": "nothing"
+    },
+    {
+        "text": "Und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wenn ",
+        "dictionary": "wenn",
+        "meaning": "if"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "ihre ",
+        "dictionary": "ihr",
+        "meaning": "her"
+    },
+    {
+        "text": "Stube ",
+        "dictionary": "die Stube",
+        "meaning": "room"
+    },
+    {
+        "text": "kommst, ",
+        "dictionary": "kommen",
+        "meaning": "come"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "vergiß ",
+        "dictionary": "vergessen",
+        "meaning": "forget"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "guten Morgen ",
+        "dictionary": "guten Morgen",
+        "meaning": "good morning"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "sagen ",
+        "dictionary": "sagen",
+        "meaning": "say"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "guck ",
+        "dictionary": "herumgucken",
+        "meaning": "look around"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "erst ",
+        "dictionary": "erst",
+        "meaning": "first"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "alle ",
+        "dictionary": "all",
+        "meaning": "all"
+    },
+    {
+        "text": "Ecken ",
+        "dictionary": "die Ecke",
+        "meaning": "corners"
+    },
+    {
+        "text": "herum.“\n\n",
+        "included_in": -6
+    },
+    {
+        "text": "„Ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "will ",
+        "dictionary": "wollen",
+        "meaning": "will"
+    },
+    {
+        "text": "schon ",
+        "dictionary": "schon",
+        "meaning": "already"
+    },
+    {
+        "text": "alles ",
+        "dictionary": "alles",
+        "meaning": "everything"
+    },
+    {
+        "text": "gut ",
+        "dictionary": "gut",
+        "meaning": "good"
+    },
+    {
+        "text": "machen“ ",
+        "dictionary": "machen",
+        "meaning": "make"
+    },
+    {
+        "text": "sagte ",
+        "dictionary": "sagen",
+        "meaning": "said"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "zur ",
+        "dictionary": "zu der",
+        "meaning": "to her"
+    },
+    {
+        "text": "Mutter, ",
+        "dictionary": "die Mutter",
+        "meaning": "mother"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "gab ihr die Hand darauf. ",
+        "dictionary": "jemandem die Hand darauf geben",
+        "meaning": "gave her word on it"
+    },
+    {
+        "text": "Die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "wohnte ",
+        "dictionary": "wohnen",
+        "meaning": "lived"
+    },
+    {
+        "text": "draußen ",
+        "dictionary": "draußen",
+        "meaning": "outside"
+    },
+    {
+        "text": "im ",
+        "dictionary": "in dem",
+        "meaning": "in the"
+    },
+    {
+        "text": "Wald, ",
+        "dictionary": "der Wald",
+        "meaning": "forest"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "halbe ",
+        "dictionary": "halb",
+        "meaning": "half"
+    },
+    {
+        "text": "Stunde ",
+        "dictionary": "die Stunde",
+        "meaning": "hour"
+    },
+    {
+        "text": "vom ",
+        "dictionary": "von dem",
+        "meaning": "from the"
+    },
+    {
+        "text": "Dorf. ",
+        "dictionary": "das Dorf",
+        "meaning": "village"
+    },
+    {
+        "text": "Wie ",
+        "dictionary": "wie",
+        "meaning": "when"
+    },
+    {
+        "text": "nun ",
+        "dictionary": "nun",
+        "meaning": "now"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wald ",
+        "dictionary": "der Wald",
+        "meaning": "forest"
+    },
+    {
+        "text": "kam, ",
+        "dictionary": "kommen",
+        "meaning": "came"
+    },
+    {
+        "text": "begegnete ",
+        "dictionary": "begegnen",
+        "meaning": "met"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "her"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf. ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "wußte ",
+        "dictionary": "wissen",
+        "meaning": "knew"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "was ",
+        "dictionary": "was",
+        "meaning": "what"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "that"
+    },
+    {
+        "text": "für ",
+        "dictionary": "für",
+        "meaning": "kind of"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "böses ",
+        "dictionary": "böse",
+        "meaning": "wicked"
+    },
+    {
+        "text": "Thier ",
+        "dictionary": "das Tier",
+        "meaning": "beast"
+    },
+    {
+        "text": "war ",
+        "dictionary": "sein",
+        "meaning": "was"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "fürchtete ",
+        "dictionary": "sich fürchten",
+        "meaning": "was afraid"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "vor ",
+        "dictionary": "vor",
+        "meaning": "before"
+    },
+    {
+        "text": "ihm. ",
+        "dictionary": "er",
+        "meaning": "him"
+    },
+    {
+        "text": "„Guten Tag, ",
+        "dictionary": "guten Tag",
+        "meaning": "hello"
+    },
+    {
+        "text": "Rothkäppchen,“ ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "sprach ",
+        "dictionary": "sprechen",
+        "meaning": "said"
+    },
+    {
+        "text": "er. ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "„Schönen Dank, ",
+        "dictionary": "schönen Dank",
+        "meaning": "thank you"
+    },
+    {
+        "text": "Wolf.“ ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "„Wo ",
+        "dictionary": "wo",
+        "meaning": "where"
+    },
+    {
+        "text": "hinaus ",
+        "dictionary": "hinaus",
+        "meaning": "headed"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "früh, ",
+        "dictionary": "früh",
+        "meaning": "early"
+    },
+    {
+        "text": "Rothkäppchen?“ ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "„Zur Großmutter.“ ",
+        "dictionary": "zu der Großmutter",
+        "meaning": "to grandmother's"
+    },
+    {
+        "text": "„Was ",
+        "dictionary": "was",
+        "meaning": "what"
+    },
+    {
+        "text": "trägst ",
+        "dictionary": "tragen",
+        "meaning": "are carrying"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "unter ",
+        "dictionary": "unter",
+        "meaning": "under"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Schürze?“ ",
+        "dictionary": "die Schürze",
+        "meaning": "apron"
+    },
+    {
+        "text": "„Kuchen ",
+        "dictionary": "der Kuchen",
+        "meaning": "cake"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "Wein: ",
+        "dictionary": "der Wein",
+        "meaning": "wine"
+    },
+    {
+        "text": "gestern ",
+        "dictionary": "gestern",
+        "meaning": "yesterday"
+    },
+    {
+        "text": "haben ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "wir ",
+        "dictionary": "wir",
+        "meaning": "we"
+    },
+    {
+        "text": "gebacken, ",
+        "dictionary": "backen",
+        "meaning": "baked"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "soll ",
+        "dictionary": "sollen",
+        "meaning": "should"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "kranke ",
+        "dictionary": "krank",
+        "meaning": "sick"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "schwache ",
+        "dictionary": "schwach",
+        "meaning": "weak"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "etwas ",
+        "dictionary": "etwas",
+        "meaning": "a little"
+    },
+    {
+        "text": "zu gut thun, ",
+        "dictionary": "sich etwas zugutetun",
+        "meaning": "treat herself"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "damit ",
+        "dictionary": "damit",
+        "meaning": "with that"
+    },
+    {
+        "text": "stärken.“ ",
+        "dictionary": "sich stärken",
+        "meaning": "regain her strength"
+    },
+    {
+        "text": "„Rothkäppchen, ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "wo ",
+        "dictionary": "wo",
+        "meaning": "where"
+    },
+    {
+        "text": "wohnt ",
+        "dictionary": "wohnen",
+        "meaning": "lives"
+    },
+    {
+        "text": "deine ",
+        "dictionary": "dein",
+        "meaning": "your"
+    },
+    {
+        "text": "Großmutter?“ ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "„Noch ",
+        "dictionary": "noch",
+        "meaning": "still"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "gute ",
+        "dictionary": "gut",
+        "meaning": "good"
+    },
+    {
+        "text": "Viertelstunde ",
+        "dictionary": "die Viertelstunde",
+        "meaning": "quarter of an hour"
+    },
+    {
+        "text": "weiter ",
+        "dictionary": "weiter",
+        "meaning": "further"
+    },
+    {
+        "text": "im ",
+        "dictionary": "in dem",
+        "meaning": "in the"
+    },
+    {
+        "text": "Wald, ",
+        "dictionary": "der Wald",
+        "meaning": "forest"
+    },
+    {
+        "text": "unter ",
+        "dictionary": "unter",
+        "meaning": "under"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "drei ",
+        "dictionary": "drei",
+        "meaning": "three"
+    },
+    {
+        "text": "großen ",
+        "dictionary": "groß",
+        "meaning": "large"
+    },
+    {
+        "text": "Eichbäumen, ",
+        "dictionary": "der Eichbaum",
+        "meaning": "oak trees"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "steht ",
+        "dictionary": "stehen",
+        "meaning": "stands"
+    },
+    {
+        "text": "ihr ",
+        "dictionary": "ihr",
+        "meaning": "her"
+    },
+    {
+        "text": "Haus, ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "unten ",
+        "dictionary": "unten",
+        "meaning": "below"
+    },
+    {
+        "text": "sind ",
+        "dictionary": "sein",
+        "meaning": "are"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Nußhecken, ",
+        "dictionary": "die Nusshecke",
+        "meaning": "hazel hedges"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "that"
+    },
+    {
+        "text": "wirst ",
+        "dictionary": "werden",
+        "meaning": "will"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "ja ",
+        "dictionary": "ja",
+        "meaning": "after all"
+    },
+    {
+        "text": "wissen“ ",
+        "dictionary": "wissen",
+        "meaning": "know"
+    },
+    {
+        "text": "sagte ",
+        "dictionary": "sagen",
+        "meaning": "said"
+    },
+    {
+        "text": "Rothkäppchen. ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "Der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "dachte ",
+        "dictionary": "denken",
+        "meaning": "thought"
+    },
+    {
+        "text": "bei sich ",
+        "dictionary": "bei sich",
+        "meaning": "to himself"
+    },
+    {
+        "text": "„das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "junge ",
+        "dictionary": "jung",
+        "meaning": "young"
+    },
+    {
+        "text": "zarte ",
+        "dictionary": "zart",
+        "meaning": "tender"
+    },
+    {
+        "text": "Ding, ",
+        "dictionary": "das Ding",
+        "meaning": "thing"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "that"
+    },
+    {
+        "text": "ist ",
+        "dictionary": "sein",
+        "meaning": "is"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "fetter ",
+        "dictionary": "fett",
+        "meaning": "plump"
+    },
+    {
+        "text": "Bissen, ",
+        "dictionary": "der Bissen",
+        "meaning": "morsel"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "it"
+    },
+    {
+        "text": "wird ",
+        "dictionary": "werden",
+        "meaning": "will"
+    },
+    {
+        "text": "noch ",
+        "dictionary": "noch",
+        "meaning": "still"
+    },
+    {
+        "text": "besser ",
+        "dictionary": "gut",
+        "meaning": "better"
+    },
+    {
+        "text": "schmecken ",
+        "dictionary": "schmecken",
+        "meaning": "taste"
+    },
+    {
+        "text": "als ",
+        "dictionary": "als",
+        "meaning": "than"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Alte: ",
+        "dictionary": "die Alte",
+        "meaning": "old woman"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "mußt ",
+        "dictionary": "müssen",
+        "meaning": "must"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "this"
+    },
+    {
+        "text": "listig ",
+        "dictionary": "listig",
+        "meaning": "cunningly"
+    },
+    {
+        "text": "anfangen, ",
+        "dictionary": "anfangen",
+        "meaning": "begin"
+    },
+    {
+        "text": "damit ",
+        "dictionary": "damit",
+        "meaning": "so that"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "beide ",
+        "dictionary": "beide",
+        "meaning": "both"
+    },
+    {
+        "text": "erschnappst.“ ",
+        "dictionary": "erschnappen",
+        "meaning": "catch"
+    },
+    {
+        "text": "Da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "gieng ",
+        "dictionary": "nebenhergehen",
+        "meaning": "walked alongside"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "Weilchen ",
+        "dictionary": "das Weilchen",
+        "meaning": "little while"
+    },
+    {
+        "text": "neben ",
+        "dictionary": "neben",
+        "meaning": "alongside"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "her, ",
+        "included_in": -6
+    },
+    {
+        "text": "dann ",
+        "dictionary": "dann",
+        "meaning": "then"
+    },
+    {
+        "text": "sprach ",
+        "dictionary": "sprechen",
+        "meaning": "said"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "„Rothkäppchen, ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "sieh ",
+        "dictionary": "sehen",
+        "meaning": "look"
+    },
+    {
+        "text": "einmal ",
+        "dictionary": "einmal",
+        "meaning": "once"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "schönen ",
+        "dictionary": "schön",
+        "meaning": "beautiful"
+    },
+    {
+        "text": "Blumen, ",
+        "dictionary": "die Blume",
+        "meaning": "flowers"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "which"
+    },
+    {
+        "text": "rings ",
+        "dictionary": "rings",
+        "meaning": "all around"
+    },
+    {
+        "text": "umher ",
+        "dictionary": "umher",
+        "meaning": "all around"
+    },
+    {
+        "text": "stehen, ",
+        "dictionary": "stehen",
+        "meaning": "stand"
+    },
+    {
+        "text": "warum ",
+        "dictionary": "warum",
+        "meaning": "why"
+    },
+    {
+        "text": "guckst ",
+        "dictionary": "sich umgucken",
+        "meaning": "look around"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "yourself"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "um? ",
+        "included_in": -4
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "glaube ",
+        "dictionary": "glauben",
+        "meaning": "believe"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "hörst ",
+        "dictionary": "hören",
+        "meaning": "hear"
+    },
+    {
+        "text": "gar ",
+        "dictionary": "gar",
+        "meaning": "at all"
+    },
+    {
+        "text": "nicht, ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "how"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Vöglein ",
+        "dictionary": "das Vöglein",
+        "meaning": "little birds"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "lieblich ",
+        "dictionary": "lieblich",
+        "meaning": "sweetly"
+    },
+    {
+        "text": "singen? ",
+        "dictionary": "singen",
+        "meaning": "sing"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "gehst ",
+        "dictionary": "gehen",
+        "meaning": "walk"
+    },
+    {
+        "text": "ja ",
+        "dictionary": "ja",
+        "meaning": "after all"
+    },
+    {
+        "text": "für ",
+        "dictionary": "für",
+        "meaning": "by"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "yourself"
+    },
+    {
+        "text": "hin ",
+        "dictionary": "hin",
+        "meaning": "along"
+    },
+    {
+        "text": "als wenn ",
+        "dictionary": "als wenn",
+        "meaning": "as if"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "zur ",
+        "dictionary": "zu der",
+        "meaning": "toward the"
+    },
+    {
+        "text": "Schule ",
+        "dictionary": "die Schule",
+        "meaning": "school"
+    },
+    {
+        "text": "giengst, ",
+        "dictionary": "gehen",
+        "meaning": "were going"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "ist ",
+        "dictionary": "sein",
+        "meaning": "it is"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "lustig ",
+        "dictionary": "lustig",
+        "meaning": "cheerful"
+    },
+    {
+        "text": "haußen ",
+        "dictionary": "draußen",
+        "meaning": "outside"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wald.“\n\n",
+        "dictionary": "der Wald",
+        "meaning": "forest"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "schlug ",
+        "dictionary": "aufschlagen",
+        "meaning": "opened"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Augen ",
+        "dictionary": "das Auge",
+        "meaning": "eyes"
+    },
+    {
+        "text": "auf, ",
+        "included_in": -3
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "als ",
+        "dictionary": "als",
+        "meaning": "when"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "sah ",
+        "dictionary": "sehen",
+        "meaning": "saw"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "how"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Sonnenstrahlen ",
+        "dictionary": "der Sonnenstrahl",
+        "meaning": "sunbeams"
+    },
+    {
+        "text": "durch ",
+        "dictionary": "durch",
+        "meaning": "through"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Bäume ",
+        "dictionary": "der Baum",
+        "meaning": "trees"
+    },
+    {
+        "text": "hin und her ",
+        "dictionary": "hin und her",
+        "meaning": "back and forth"
+    },
+    {
+        "text": "tanzten, ",
+        "dictionary": "tanzen",
+        "meaning": "danced"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "alles ",
+        "dictionary": "alles",
+        "meaning": "everything"
+    },
+    {
+        "text": "voll ",
+        "dictionary": "voll",
+        "meaning": "full"
+    },
+    {
+        "text": "schöner ",
+        "dictionary": "schön",
+        "meaning": "beautiful"
+    },
+    {
+        "text": "Blumen ",
+        "dictionary": "die Blume",
+        "meaning": "flowers"
+    },
+    {
+        "text": "stand, ",
+        "dictionary": "stehen",
+        "meaning": "stood"
+    },
+    {
+        "text": "dachte ",
+        "dictionary": "denken",
+        "meaning": "thought"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "„wenn ",
+        "dictionary": "wenn",
+        "meaning": "if"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "einen ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "frischen ",
+        "dictionary": "frisch",
+        "meaning": "fresh"
+    },
+    {
+        "text": "Strauß ",
+        "dictionary": "der Strauß",
+        "meaning": "bunch of flowers"
+    },
+    {
+        "text": "mitbringe, ",
+        "dictionary": "mitbringen",
+        "meaning": "bring along"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "it"
+    },
+    {
+        "text": "wird ",
+        "dictionary": "werden",
+        "meaning": "will"
+    },
+    {
+        "text": "ihr ",
+        "dictionary": "sie",
+        "meaning": "to her"
+    },
+    {
+        "text": "auch ",
+        "dictionary": "auch",
+        "meaning": "also"
+    },
+    {
+        "text": "Freude ",
+        "dictionary": "die Freude",
+        "meaning": "delight"
+    },
+    {
+        "text": "machen; ",
+        "dictionary": "machen",
+        "meaning": "make"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "ist ",
+        "dictionary": "sein",
+        "meaning": "is"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "früh ",
+        "dictionary": "früh",
+        "meaning": "early"
+    },
+    {
+        "text": "am ",
+        "dictionary": "an dem",
+        "meaning": "at the"
+    },
+    {
+        "text": "Tag, ",
+        "dictionary": "der Tag",
+        "meaning": "day"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "doch ",
+        "dictionary": "doch",
+        "meaning": "after all"
+    },
+    {
+        "text": "zu rechter Zeit ",
+        "dictionary": "zu rechter Zeit",
+        "meaning": "in good time"
+    },
+    {
+        "text": "ankomme,“ ",
+        "dictionary": "ankommen",
+        "meaning": "arrive"
+    },
+    {
+        "text": "lief ",
+        "dictionary": "ablaufen",
+        "meaning": "strayed from"
+    },
+    {
+        "text": "vom ",
+        "dictionary": "von dem",
+        "meaning": "from the"
+    },
+    {
+        "text": "Wege ",
+        "dictionary": "der Weg",
+        "meaning": "path"
+    },
+    {
+        "text": "ab ",
+        "included_in": -3
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wald ",
+        "dictionary": "der Wald",
+        "meaning": "forest"
+    },
+    {
+        "text": "hinein ",
+        "dictionary": "hinein",
+        "meaning": "in"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "suchte ",
+        "dictionary": "suchen",
+        "meaning": "tried"
+    },
+    {
+        "text": "Blumen. ",
+        "dictionary": "die Blume",
+        "meaning": "flowers"
+    },
+    {
+        "text": "Und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wenn ",
+        "dictionary": "wenn",
+        "meaning": "if"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "einer",
+        "meaning": "one"
+    },
+    {
+        "text": "gebrochen ",
+        "dictionary": "brechen",
+        "meaning": "picked"
+    },
+    {
+        "text": "hatte, ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "meinte ",
+        "dictionary": "meinen",
+        "meaning": "thought"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "weiter ",
+        "dictionary": "weiter",
+        "meaning": "further"
+    },
+    {
+        "text": "hinaus ",
+        "dictionary": "hinaus",
+        "meaning": "out"
+    },
+    {
+        "text": "stände ",
+        "dictionary": "stehen",
+        "meaning": "stood"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "einer",
+        "meaning": "one"
+    },
+    {
+        "text": "schönere, ",
+        "dictionary": "schön",
+        "meaning": "more beautiful one"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "lief ",
+        "dictionary": "laufen",
+        "meaning": "ran"
+    },
+    {
+        "text": "darnach, ",
+        "dictionary": "danach",
+        "meaning": "after it"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "gerieth ",
+        "dictionary": "geraten",
+        "meaning": "strayed"
+    },
+    {
+        "text": "immer ",
+        "dictionary": "immer",
+        "meaning": "always"
+    },
+    {
+        "text": "tiefer ",
+        "dictionary": "tief",
+        "meaning": "deeper"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wald ",
+        "dictionary": "der Wald",
+        "meaning": "forest"
+    },
+    {
+        "text": "hinein. ",
+        "dictionary": "hinein",
+        "meaning": "in"
+    },
+    {
+        "text": "Der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "gieng ",
+        "dictionary": "gehen",
+        "meaning": "went"
+    },
+    {
+        "text": "geradeswegs ",
+        "dictionary": "geradeswegs",
+        "meaning": "straight"
+    },
+    {
+        "text": "nach ",
+        "dictionary": "nach",
+        "meaning": "to"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Haus ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "klopfte ",
+        "dictionary": "klopfen",
+        "meaning": "knocked"
+    },
+    {
+        "text": "an ",
+        "dictionary": "an",
+        "meaning": "at"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Thüre. ",
+        "dictionary": "die Tür",
+        "meaning": "door"
+    },
+    {
+        "text": "„Wer ",
+        "dictionary": "wer",
+        "meaning": "who"
+    },
+    {
+        "text": "ist ",
+        "dictionary": "sein",
+        "meaning": "is"
+    },
+    {
+        "text": "draußen?“ ",
+        "dictionary": "draußen",
+        "meaning": "outside"
+    },
+    {
+        "text": "„Rothkäppchen, ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "who"
+    },
+    {
+        "text": "bringt ",
+        "dictionary": "bringen",
+        "meaning": "is bringing"
+    },
+    {
+        "text": "Kuchen ",
+        "dictionary": "der Kuchen",
+        "meaning": "cake"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "Wein, ",
+        "dictionary": "der Wein",
+        "meaning": "wine"
+    },
+    {
+        "text": "mach ",
+        "dictionary": "aufmachen",
+        "meaning": "open up"
+    },
+    {
+        "text": "auf.“ ",
+        "included_in": -1
+    },
+    {
+        "text": "„Drück ",
+        "dictionary": "drücken",
+        "meaning": "press"
+    },
+    {
+        "text": "nur ",
+        "dictionary": "nur",
+        "meaning": "only"
+    },
+    {
+        "text": "auf ",
+        "dictionary": "auf",
+        "meaning": "on"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Klinke,“ ",
+        "dictionary": "die Klinke",
+        "meaning": "door handle"
+    },
+    {
+        "text": "rief ",
+        "dictionary": "rufen",
+        "meaning": "called"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "„ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "bin ",
+        "dictionary": "sein",
+        "meaning": "am"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "too"
+    },
+    {
+        "text": "schwach ",
+        "dictionary": "schwach",
+        "meaning": "weak"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "kann ",
+        "dictionary": "können",
+        "meaning": "can"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "aufstehen.“ ",
+        "dictionary": "aufstehen",
+        "meaning": "get up"
+    },
+    {
+        "text": "Der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "drückte ",
+        "dictionary": "drücken",
+        "meaning": "pressed"
+    },
+    {
+        "text": "auf ",
+        "dictionary": "auf",
+        "meaning": "on"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Klinke, ",
+        "dictionary": "die Klinke",
+        "meaning": "door handle"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Thüre ",
+        "dictionary": "die Tür",
+        "meaning": "door"
+    },
+    {
+        "text": "sprang ",
+        "dictionary": "aufspringen",
+        "meaning": "sprang open"
+    },
+    {
+        "text": "auf ",
+        "included_in": -1
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "gieng, ",
+        "dictionary": "gehen",
+        "meaning": "went"
+    },
+    {
+        "text": "ohne ",
+        "dictionary": "ohne",
+        "meaning": "without"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "Wort ",
+        "dictionary": "das Wort",
+        "meaning": "word"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "sprechen, ",
+        "dictionary": "sprechen",
+        "meaning": "speak"
+    },
+    {
+        "text": "gerade ",
+        "dictionary": "gerade",
+        "meaning": "just"
+    },
+    {
+        "text": "zum ",
+        "dictionary": "zu dem",
+        "meaning": "to the"
+    },
+    {
+        "text": "Bett ",
+        "dictionary": "das Bett",
+        "meaning": "bed"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "verschluckte ",
+        "dictionary": "verschlucken",
+        "meaning": "swallowed"
+    },
+    {
+        "text": "sie. ",
+        "dictionary": "sie",
+        "meaning": "her"
+    },
+    {
+        "text": "Dann ",
+        "dictionary": "dann",
+        "meaning": "then"
+    },
+    {
+        "text": "that ",
+        "dictionary": "antun",
+        "meaning": "put on"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "ihre ",
+        "dictionary": "ihr",
+        "meaning": "her"
+    },
+    {
+        "text": "Kleider ",
+        "dictionary": "das Kleid",
+        "meaning": "clothes"
+    },
+    {
+        "text": "an, ",
+        "included_in": -4
+    },
+    {
+        "text": "setzte ",
+        "dictionary": "aufsetzen",
+        "meaning": "put on"
+    },
+    {
+        "text": "ihre ",
+        "dictionary": "ihr",
+        "meaning": "her"
+    },
+    {
+        "text": "Haube ",
+        "dictionary": "die Haube",
+        "meaning": "nightcap"
+    },
+    {
+        "text": "auf, ",
+        "included_in": -3
+    },
+    {
+        "text": "legte ",
+        "dictionary": "legen",
+        "meaning": "put"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "himself"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "ihr ",
+        "dictionary": "ihr",
+        "meaning": "her"
+    },
+    {
+        "text": "Bett ",
+        "dictionary": "das Bett",
+        "meaning": "bed"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "zog ",
+        "dictionary": "vorziehen",
+        "meaning": "drew shut"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Vorhänge ",
+        "dictionary": "der Vorhang",
+        "meaning": "curtains"
+    },
+    {
+        "text": "vor.\n\n",
+        "included_in": -3
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "war ",
+        "dictionary": "sein",
+        "meaning": "was"
+    },
+    {
+        "text": "nach ",
+        "dictionary": "nach",
+        "meaning": "after"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Blumen ",
+        "dictionary": "die Blume",
+        "meaning": "flowers"
+    },
+    {
+        "text": "herum ",
+        "dictionary": "herum",
+        "meaning": "around"
+    },
+    {
+        "text": "gelaufen, ",
+        "dictionary": "laufen",
+        "meaning": "walked"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "als ",
+        "dictionary": "als",
+        "meaning": "when"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "viel ",
+        "dictionary": "viel",
+        "meaning": "much"
+    },
+    {
+        "text": "zusammen ",
+        "dictionary": "zusammen",
+        "meaning": "together"
+    },
+    {
+        "text": "hatte, ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "keine ",
+        "dictionary": "kein",
+        "meaning": "no"
+    },
+    {
+        "text": "mehr ",
+        "dictionary": "mehr",
+        "meaning": "more"
+    },
+    {
+        "text": "tragen ",
+        "dictionary": "tragen",
+        "meaning": "carry"
+    },
+    {
+        "text": "konnte, ",
+        "dictionary": "können",
+        "meaning": "could"
+    },
+    {
+        "text": "fiel ",
+        "dictionary": "einfallen",
+        "meaning": "came to mind"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "to her"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "wieder ",
+        "dictionary": "wieder",
+        "meaning": "again"
+    },
+    {
+        "text": "ein ",
+        "included_in": -5
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "machte ",
+        "dictionary": "machen",
+        "meaning": "made"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "auf den Weg ",
+        "dictionary": "sich auf den Weg machen",
+        "meaning": "on her way"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "ihr. ",
+        "dictionary": "sie",
+        "meaning": "to her"
+    },
+    {
+        "text": "Es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "wunderte ",
+        "dictionary": "sich wundern",
+        "meaning": "was surprised"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Thüre ",
+        "dictionary": "die Tür",
+        "meaning": "door"
+    },
+    {
+        "text": "aufstand, ",
+        "dictionary": "aufstehen",
+        "meaning": "got up"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "when"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Stube ",
+        "dictionary": "die Stube",
+        "meaning": "room"
+    },
+    {
+        "text": "trat, ",
+        "dictionary": "treten",
+        "meaning": "stepped"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "kam ",
+        "dictionary": "vorkommen",
+        "meaning": "seemed"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "to her"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "seltsam ",
+        "dictionary": "seltsam",
+        "meaning": "strange"
+    },
+    {
+        "text": "darin ",
+        "dictionary": "darin",
+        "meaning": "inside"
+    },
+    {
+        "text": "vor, ",
+        "included_in": -6
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "dachte ",
+        "dictionary": "denken",
+        "meaning": "thought"
+    },
+    {
+        "text": "„ei, ",
+        "dictionary": "ei",
+        "meaning": "oh"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "mein ",
+        "dictionary": "mein",
+        "meaning": "my"
+    },
+    {
+        "text": "Gott, ",
+        "dictionary": "Gott",
+        "meaning": "God"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "how"
+    },
+    {
+        "text": "ängstlich ",
+        "dictionary": "ängstlich",
+        "meaning": "uneasy"
+    },
+    {
+        "text": "wird ",
+        "dictionary": "werden",
+        "meaning": "will"
+    },
+    {
+        "text": "mirs ",
+        "dictionary": "mir es",
+        "meaning": "to me"
+    },
+    {
+        "text": "heute ",
+        "dictionary": "heute",
+        "meaning": "today"
+    },
+    {
+        "text": "zu Muth, ",
+        "dictionary": "zumute",
+        "meaning": "in spirit"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "bin ",
+        "dictionary": "sein",
+        "meaning": "am"
+    },
+    {
+        "text": "sonst ",
+        "dictionary": "sonst",
+        "meaning": "otherwise"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "gerne ",
+        "dictionary": "gern",
+        "meaning": "happily"
+    },
+    {
+        "text": "bei ",
+        "dictionary": "bei",
+        "meaning": "at"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter!“ ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "Es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "rief ",
+        "dictionary": "rufen",
+        "meaning": "called"
+    },
+    {
+        "text": "„guten Morgen,“ ",
+        "dictionary": "guten Morgen",
+        "meaning": "good morning"
+    },
+    {
+        "text": "bekam ",
+        "dictionary": "bekommen",
+        "meaning": "got"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "keine ",
+        "dictionary": "kein",
+        "meaning": "no"
+    },
+    {
+        "text": "Antwort. ",
+        "dictionary": "die Antwort",
+        "meaning": "answer"
+    },
+    {
+        "text": "Darauf ",
+        "dictionary": "darauf",
+        "meaning": "to that"
+    },
+    {
+        "text": "gieng ",
+        "dictionary": "gehen",
+        "meaning": "went"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "zum ",
+        "dictionary": "zu dem",
+        "meaning": "to the"
+    },
+    {
+        "text": "Bett ",
+        "dictionary": "das Bett",
+        "meaning": "bed"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "zog ",
+        "dictionary": "zurückziehen",
+        "meaning": "drew back"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Vorhänge ",
+        "dictionary": "der Vorhang",
+        "meaning": "curtains"
+    },
+    {
+        "text": "zurück: ",
+        "included_in": -3
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "there"
+    },
+    {
+        "text": "lag ",
+        "dictionary": "liegen",
+        "meaning": "lay"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "hatte ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Haube ",
+        "dictionary": "die Haube",
+        "meaning": "nightcap"
+    },
+    {
+        "text": "tief ",
+        "dictionary": "tief",
+        "meaning": "low"
+    },
+    {
+        "text": "ins ",
+        "dictionary": "in das",
+        "meaning": "into the"
+    },
+    {
+        "text": "Gesicht ",
+        "dictionary": "das Gesicht",
+        "meaning": "face"
+    },
+    {
+        "text": "gesetzt ",
+        "dictionary": "setzen",
+        "meaning": "pulled"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "sah ",
+        "dictionary": "aussehen",
+        "meaning": "looked"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "wunderlich ",
+        "dictionary": "wunderlich",
+        "meaning": "strange"
+    },
+    {
+        "text": "aus. ",
+        "included_in": -3
+    },
+    {
+        "text": "„Ei, ",
+        "dictionary": "ei",
+        "meaning": "oh"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "was ",
+        "dictionary": "was für",
+        "meaning": "what"
+    },
+    {
+        "text": "hast ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "für ",
+        "included_in": -3
+    },
+    {
+        "text": "große ",
+        "dictionary": "groß",
+        "meaning": "great"
+    },
+    {
+        "text": "Ohren!“ ",
+        "dictionary": "das Ohr",
+        "meaning": "ears"
+    },
+    {
+        "text": "„Daß ",
+        "dictionary": "dass",
+        "meaning": "so that"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "besser ",
+        "dictionary": "gut",
+        "meaning": "better"
+    },
+    {
+        "text": "hören ",
+        "dictionary": "hören",
+        "meaning": "hear"
+    },
+    {
+        "text": "kann.“ ",
+        "dictionary": "können",
+        "meaning": "can"
+    },
+    {
+        "text": "„Ei, ",
+        "dictionary": "ei",
+        "meaning": "oh"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "was ",
+        "dictionary": "was für",
+        "meaning": "what"
+    },
+    {
+        "text": "hast ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "für ",
+        "included_in": -3
+    },
+    {
+        "text": "große ",
+        "dictionary": "groß",
+        "meaning": "great"
+    },
+    {
+        "text": "Augen!“ ",
+        "dictionary": "das Auge",
+        "meaning": "eyes"
+    },
+    {
+        "text": "„Daß ",
+        "dictionary": "dass",
+        "meaning": "so that"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "besser ",
+        "dictionary": "gut",
+        "meaning": "better"
+    },
+    {
+        "text": "sehen ",
+        "dictionary": "sehen",
+        "meaning": "see"
+    },
+    {
+        "text": "kann.“ ",
+        "dictionary": "können",
+        "meaning": "can"
+    },
+    {
+        "text": "„Ei, ",
+        "dictionary": "ei",
+        "meaning": "oh"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "was ",
+        "dictionary": "was für",
+        "meaning": "what"
+    },
+    {
+        "text": "hast ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "für ",
+        "included_in": -3
+    },
+    {
+        "text": "große ",
+        "dictionary": "groß",
+        "meaning": "great"
+    },
+    {
+        "text": "Hände!“ ",
+        "dictionary": "die Hand",
+        "meaning": "hands"
+    },
+    {
+        "text": "„Daß ",
+        "dictionary": "dass",
+        "meaning": "so that"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "besser ",
+        "dictionary": "gut",
+        "meaning": "better"
+    },
+    {
+        "text": "packen ",
+        "dictionary": "packen",
+        "meaning": "grab"
+    },
+    {
+        "text": "kann.“ ",
+        "dictionary": "können",
+        "meaning": "can"
+    },
+    {
+        "text": "„Aber, ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "was ",
+        "dictionary": "was für",
+        "meaning": "what"
+    },
+    {
+        "text": "hast ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "für ",
+        "included_in": -3
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "entsetzlich ",
+        "dictionary": "entsetzlich",
+        "meaning": "terribly"
+    },
+    {
+        "text": "großes ",
+        "dictionary": "groß",
+        "meaning": "great"
+    },
+    {
+        "text": "Maul!“ ",
+        "dictionary": "das Maul",
+        "meaning": "mouth"
+    },
+    {
+        "text": "„Daß ",
+        "dictionary": "dass",
+        "meaning": "so that"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "besser ",
+        "dictionary": "gut",
+        "meaning": "better"
+    },
+    {
+        "text": "fressen ",
+        "dictionary": "fressen",
+        "meaning": "eat"
+    },
+    {
+        "text": "kann.“ ",
+        "dictionary": "können",
+        "meaning": "can"
+    },
+    {
+        "text": "Kaum ",
+        "dictionary": "kaum",
+        "meaning": "barely"
+    },
+    {
+        "text": "hatte ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "that"
+    },
+    {
+        "text": "gesagt, ",
+        "dictionary": "sagen",
+        "meaning": "said"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "that ",
+        "dictionary": "einen Satz tun",
+        "meaning": "leapt"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "einen ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "Satz ",
+        "dictionary": "der Satz",
+        "meaning": "leap"
+    },
+    {
+        "text": "aus ",
+        "dictionary": "aus",
+        "meaning": "from"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Bette ",
+        "dictionary": "das Bett",
+        "meaning": "bed"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "verschlang ",
+        "dictionary": "verschlingen",
+        "meaning": "swallowed"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "arme ",
+        "dictionary": "arm",
+        "meaning": "poor"
+    },
+    {
+        "text": "Rothkäppchen.\n\n",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "Wie ",
+        "dictionary": "wie",
+        "meaning": "when"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "sein ",
+        "dictionary": "sein",
+        "meaning": "his"
+    },
+    {
+        "text": "Gelüsten ",
+        "dictionary": "das Gelüsten",
+        "meaning": "craving"
+    },
+    {
+        "text": "gestillt ",
+        "dictionary": "stillen",
+        "meaning": "satisfied"
+    },
+    {
+        "text": "hatte, ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "legte ",
+        "dictionary": "legen",
+        "meaning": "put"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "himself"
+    },
+    {
+        "text": "wieder ",
+        "dictionary": "wieder",
+        "meaning": "again"
+    },
+    {
+        "text": "ins ",
+        "dictionary": "in das",
+        "meaning": "into the"
+    },
+    {
+        "text": "Bett, ",
+        "dictionary": "das Bett",
+        "meaning": "bed"
+    },
+    {
+        "text": "schlief ",
+        "dictionary": "einschlafen",
+        "meaning": "fell asleep"
+    },
+    {
+        "text": "ein ",
+        "included_in": -1
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "fieng an ",
+        "dictionary": "anfangen",
+        "meaning": "began"
+    },
+    {
+        "text": "überlaut ",
+        "dictionary": "überlaut",
+        "meaning": "very loudly"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "schnarchen. ",
+        "dictionary": "schnarchen",
+        "meaning": "snore"
+    },
+    {
+        "text": "Der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Jäger ",
+        "dictionary": "der Jäger",
+        "meaning": "huntsman"
+    },
+    {
+        "text": "gieng ",
+        "dictionary": "vorbeigehen",
+        "meaning": "passed by"
+    },
+    {
+        "text": "eben ",
+        "dictionary": "eben",
+        "meaning": "simply"
+    },
+    {
+        "text": "an ",
+        "dictionary": "an",
+        "meaning": "at"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Haus ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "vorbei ",
+        "included_in": -5
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "dachte ",
+        "dictionary": "denken",
+        "meaning": "thought"
+    },
+    {
+        "text": "„wie ",
+        "dictionary": "wie",
+        "meaning": "how"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "alte ",
+        "dictionary": "alt",
+        "meaning": "old"
+    },
+    {
+        "text": "Frau ",
+        "dictionary": "die Frau",
+        "meaning": "Mrs."
+    },
+    {
+        "text": "schnarcht, ",
+        "dictionary": "schnarchen",
+        "meaning": "snores"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "mußt ",
+        "dictionary": "müssen",
+        "meaning": "must"
+    },
+    {
+        "text": "doch ",
+        "dictionary": "doch",
+        "meaning": "after all"
+    },
+    {
+        "text": "sehen ",
+        "dictionary": "sehen",
+        "meaning": "see"
+    },
+    {
+        "text": "ob ",
+        "dictionary": "ob",
+        "meaning": "whether"
+    },
+    {
+        "text": "ihr ",
+        "dictionary": "sie",
+        "meaning": "her"
+    },
+    {
+        "text": "etwas ",
+        "dictionary": "etwas",
+        "meaning": "anything"
+    },
+    {
+        "text": "fehlt.“ ",
+        "dictionary": "fehlen",
+        "meaning": "is wrong"
+    },
+    {
+        "text": "Da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "trat ",
+        "dictionary": "treten",
+        "meaning": "stepped"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Stube, ",
+        "dictionary": "die Stube",
+        "meaning": "room"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "when"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "vor ",
+        "dictionary": "vor",
+        "meaning": "before"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Bette ",
+        "dictionary": "das Bett",
+        "meaning": "bed"
+    },
+    {
+        "text": "kam, ",
+        "dictionary": "kommen",
+        "meaning": "came"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "sah ",
+        "dictionary": "sehen",
+        "meaning": "saw"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "darin ",
+        "dictionary": "darin",
+        "meaning": "inside"
+    },
+    {
+        "text": "lag. ",
+        "dictionary": "liegen",
+        "meaning": "lay"
+    },
+    {
+        "text": "„Finde ",
+        "dictionary": "finden",
+        "meaning": "so I find"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "hier, ",
+        "dictionary": "hier",
+        "meaning": "here"
+    },
+    {
+        "text": "du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "alter ",
+        "dictionary": "alt",
+        "meaning": "old"
+    },
+    {
+        "text": "Sünder,“ ",
+        "dictionary": "der Sünder",
+        "meaning": "sinner"
+    },
+    {
+        "text": "sagte ",
+        "dictionary": "sagen",
+        "meaning": "said"
+    },
+    {
+        "text": "er, ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "„ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "habe ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "dich ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "lange ",
+        "dictionary": "lange",
+        "meaning": "a long time"
+    },
+    {
+        "text": "gesucht.“ ",
+        "dictionary": "suchen",
+        "meaning": "looked for"
+    },
+    {
+        "text": "Nun ",
+        "dictionary": "nun",
+        "meaning": "now"
+    },
+    {
+        "text": "wollte ",
+        "dictionary": "wollen",
+        "meaning": "wanted"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "seine ",
+        "dictionary": "sein",
+        "meaning": "his"
+    },
+    {
+        "text": "Büchse ",
+        "dictionary": "die Büchse",
+        "meaning": "rifle"
+    },
+    {
+        "text": "anlegen, ",
+        "dictionary": "anlegen",
+        "meaning": "aim"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "fiel ",
+        "dictionary": "einfallen",
+        "meaning": "occurred"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "er",
+        "meaning": "to him"
+    },
+    {
+        "text": "ein ",
+        "included_in": -2
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "könnte ",
+        "dictionary": "können",
+        "meaning": "could"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "gefressen ",
+        "dictionary": "fressen",
+        "meaning": "eaten"
+    },
+    {
+        "text": "haben, ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "wäre ",
+        "dictionary": "sein",
+        "meaning": "would be"
+    },
+    {
+        "text": "noch ",
+        "dictionary": "noch",
+        "meaning": "still"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "retten: ",
+        "dictionary": "retten",
+        "meaning": "rescue"
+    },
+    {
+        "text": "schoß ",
+        "dictionary": "schießen",
+        "meaning": "shot"
+    },
+    {
+        "text": "nicht, ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "sondern ",
+        "dictionary": "sondern",
+        "meaning": "but rather"
+    },
+    {
+        "text": "nahm ",
+        "dictionary": "nehmen",
+        "meaning": "took"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "Scheere ",
+        "dictionary": "die Schere",
+        "meaning": "scissors"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "fieng an ",
+        "dictionary": "anfangen",
+        "meaning": "began"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "schlafenden ",
+        "dictionary": "schlafend",
+        "meaning": "sleeping"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Bauch ",
+        "dictionary": "der Bauch",
+        "meaning": "belly"
+    },
+    {
+        "text": "aufzuschneiden. ",
+        "dictionary": "aufschneiden",
+        "meaning": "cut open"
+    },
+    {
+        "text": "Wie ",
+        "dictionary": "wie",
+        "meaning": "when"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "ein paar ",
+        "dictionary": "ein paar",
+        "meaning": "a few"
+    },
+    {
+        "text": "Schnitte ",
+        "dictionary": "der Schnitt",
+        "meaning": "cuts"
+    },
+    {
+        "text": "gethan ",
+        "dictionary": "tun",
+        "meaning": "made"
+    },
+    {
+        "text": "hatte, ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "sah ",
+        "dictionary": "sehen",
+        "meaning": "saw"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "rothe ",
+        "dictionary": "rot",
+        "meaning": "red"
+    },
+    {
+        "text": "Käppchen ",
+        "dictionary": "das Käppchen",
+        "meaning": "little cap"
+    },
+    {
+        "text": "leuchten, ",
+        "dictionary": "leuchten",
+        "meaning": "shine"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "noch ",
+        "dictionary": "noch",
+        "meaning": "still"
+    },
+    {
+        "text": "ein paar ",
+        "dictionary": "ein paar",
+        "meaning": "a few"
+    },
+    {
+        "text": "Schnitte, ",
+        "dictionary": "der Schnitt",
+        "meaning": "cuts"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "sprang ",
+        "dictionary": "herausspringen",
+        "meaning": "jumped out"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Mädchen ",
+        "dictionary": "das Mädchen",
+        "meaning": "girls"
+    },
+    {
+        "text": "heraus ",
+        "included_in": -3
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "rief ",
+        "dictionary": "rufen",
+        "meaning": "called"
+    },
+    {
+        "text": "„ach, ",
+        "dictionary": "ach",
+        "meaning": "oh"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "how"
+    },
+    {
+        "text": "war ",
+        "dictionary": "sein",
+        "meaning": "was"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "erschrocken, ",
+        "dictionary": "erschrecken",
+        "meaning": "frightened"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "how"
+    },
+    {
+        "text": "wars ",
+        "dictionary": "war es",
+        "meaning": "it was"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "dunkel ",
+        "dictionary": "dunkel",
+        "meaning": "dark"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "seinem ",
+        "dictionary": "sein",
+        "meaning": "his"
+    },
+    {
+        "text": "Leib!“ ",
+        "dictionary": "der Leib",
+        "meaning": "body"
+    },
+    {
+        "text": "Und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "dann ",
+        "dictionary": "dann",
+        "meaning": "then"
+    },
+    {
+        "text": "kam ",
+        "dictionary": "herauskommen",
+        "meaning": "came out"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "alte ",
+        "dictionary": "alt",
+        "meaning": "old"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "auch noch ",
+        "dictionary": "auch noch",
+        "meaning": "as well"
+    },
+    {
+        "text": "lebendig ",
+        "dictionary": "lebendig",
+        "meaning": "alive"
+    },
+    {
+        "text": "heraus ",
+        "included_in": -6
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "konnte ",
+        "dictionary": "können",
+        "meaning": "could"
+    },
+    {
+        "text": "kaum ",
+        "dictionary": "kaum",
+        "meaning": "barely"
+    },
+    {
+        "text": "athmen. ",
+        "dictionary": "atmen",
+        "meaning": "breathe"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "holte ",
+        "dictionary": "holen",
+        "meaning": "fetched"
+    },
+    {
+        "text": "geschwind ",
+        "dictionary": "geschwind",
+        "meaning": "quickly"
+    },
+    {
+        "text": "große ",
+        "dictionary": "groß",
+        "meaning": "great"
+    },
+    {
+        "text": "Steine, ",
+        "dictionary": "der Stein",
+        "meaning": "stones"
+    },
+    {
+        "text": "damit ",
+        "dictionary": "damit",
+        "meaning": "with that"
+    },
+    {
+        "text": "füllten ",
+        "dictionary": "füllen",
+        "meaning": "filled"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "they"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Leib, ",
+        "dictionary": "der Leib",
+        "meaning": "body"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "when"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "aufwachte, ",
+        "dictionary": "aufwachen",
+        "meaning": "woke up"
+    },
+    {
+        "text": "wollte ",
+        "dictionary": "wollen",
+        "meaning": "wanted"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "fortspringen, ",
+        "dictionary": "fortspringen",
+        "meaning": "leap away"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Steine ",
+        "dictionary": "der Stein",
+        "meaning": "stones"
+    },
+    {
+        "text": "waren ",
+        "dictionary": "sein",
+        "meaning": "were"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "schwer, ",
+        "dictionary": "schwer",
+        "meaning": "difficult"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "gleich ",
+        "dictionary": "gleich",
+        "meaning": "immediately"
+    },
+    {
+        "text": "niedersank ",
+        "dictionary": "niedersinken",
+        "meaning": "collapsed"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "himself"
+    },
+    {
+        "text": "todt ",
+        "dictionary": "tot",
+        "meaning": "dead"
+    },
+    {
+        "text": "fiel.\n\n",
+        "dictionary": "fallen",
+        "meaning": "fell"
+    },
+    {
+        "text": "Da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "waren ",
+        "dictionary": "sein",
+        "meaning": "were"
+    },
+    {
+        "text": "alle ",
+        "dictionary": "all",
+        "meaning": "all"
+    },
+    {
+        "text": "drei ",
+        "dictionary": "drei",
+        "meaning": "three"
+    },
+    {
+        "text": "vergnügt; ",
+        "dictionary": "vergnügt",
+        "meaning": "happy"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Jäger ",
+        "dictionary": "der Jäger",
+        "meaning": "huntsman"
+    },
+    {
+        "text": "zog ",
+        "dictionary": "abziehen",
+        "meaning": "pulled off"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Pelz ",
+        "dictionary": "der Pelz",
+        "meaning": "pelt"
+    },
+    {
+        "text": "ab ",
+        "included_in": -5
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "gieng ",
+        "dictionary": "gehen",
+        "meaning": "went"
+    },
+    {
+        "text": "damit ",
+        "dictionary": "damit",
+        "meaning": "with it"
+    },
+    {
+        "text": "heim, ",
+        "dictionary": "heim",
+        "meaning": "home"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "aß ",
+        "dictionary": "essen",
+        "meaning": "ate"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Kuchen ",
+        "dictionary": "der Kuchen",
+        "meaning": "cake"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "trank ",
+        "dictionary": "trinken",
+        "meaning": "drank"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wein ",
+        "dictionary": "der Wein",
+        "meaning": "wine"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "which"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "gebracht ",
+        "dictionary": "bringen",
+        "meaning": "persuaded"
+    },
+    {
+        "text": "hatte, ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "erholte ",
+        "dictionary": "sich erholen",
+        "meaning": "recovered"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "wieder, ",
+        "dictionary": "wieder",
+        "meaning": "again"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "dachte ",
+        "dictionary": "denken",
+        "meaning": "thought"
+    },
+    {
+        "text": "„du ",
+        "dictionary": "du",
+        "meaning": "you"
+    },
+    {
+        "text": "willst ",
+        "dictionary": "wollen",
+        "meaning": "will"
+    },
+    {
+        "text": "dein Lebtag ",
+        "dictionary": "dein Lebtag",
+        "meaning": "for the rest of your life"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "wieder ",
+        "dictionary": "wieder",
+        "meaning": "again"
+    },
+    {
+        "text": "allein ",
+        "dictionary": "allein",
+        "meaning": "alone"
+    },
+    {
+        "text": "vom ",
+        "dictionary": "von dem",
+        "meaning": "from the"
+    },
+    {
+        "text": "Wege ",
+        "dictionary": "der Weg",
+        "meaning": "path"
+    },
+    {
+        "text": "ab ",
+        "dictionary": "ab",
+        "meaning": "off"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wald ",
+        "dictionary": "der Wald",
+        "meaning": "forest"
+    },
+    {
+        "text": "laufen, ",
+        "dictionary": "laufen",
+        "meaning": "walk"
+    },
+    {
+        "text": "wenn ",
+        "dictionary": "wenn",
+        "meaning": "if"
+    },
+    {
+        "text": "dirs ",
+        "dictionary": "dir es",
+        "meaning": "it to you"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Mutter ",
+        "dictionary": "die Mutter",
+        "meaning": "mother"
+    },
+    {
+        "text": "verboten ",
+        "dictionary": "verbieten",
+        "meaning": "forbidden"
+    },
+    {
+        "text": "hat.“\n\n",
+        "dictionary": "haben",
+        "meaning": "has"
+    },
+    {
+        "text": "Es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "wird ",
+        "dictionary": "werden",
+        "meaning": "is"
+    },
+    {
+        "text": "auch ",
+        "dictionary": "auch",
+        "meaning": "also"
+    },
+    {
+        "text": "erzählt, ",
+        "dictionary": "erzählen",
+        "meaning": "told"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "einmal, ",
+        "dictionary": "einmal",
+        "meaning": "once"
+    },
+    {
+        "text": "als ",
+        "dictionary": "als",
+        "meaning": "when"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "alten ",
+        "dictionary": "alt",
+        "meaning": "old"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "wieder ",
+        "dictionary": "wieder",
+        "meaning": "again"
+    },
+    {
+        "text": "Gebackenes ",
+        "dictionary": "das Gebackene",
+        "meaning": "baked treats"
+    },
+    {
+        "text": "brachte, ",
+        "dictionary": "bringen",
+        "meaning": "brought"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "anderer ",
+        "dictionary": "ander",
+        "meaning": "another"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "to her"
+    },
+    {
+        "text": "zugesprochen ",
+        "dictionary": "zusprechen",
+        "meaning": "spoken to"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "her"
+    },
+    {
+        "text": "vom ",
+        "dictionary": "von dem",
+        "meaning": "from the"
+    },
+    {
+        "text": "Wege ",
+        "dictionary": "der Weg",
+        "meaning": "path"
+    },
+    {
+        "text": "habe ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "ableiten ",
+        "dictionary": "ableiten",
+        "meaning": "lure away"
+    },
+    {
+        "text": "wollen. ",
+        "dictionary": "wollen",
+        "meaning": "want"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "hütete ",
+        "dictionary": "sich hüten",
+        "meaning": "was on her guard"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "herself"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "gieng ",
+        "dictionary": "gehen",
+        "meaning": "went"
+    },
+    {
+        "text": "gerade ",
+        "dictionary": "gerade",
+        "meaning": "just"
+    },
+    {
+        "text": "fort ",
+        "dictionary": "fort",
+        "meaning": "on"
+    },
+    {
+        "text": "seines ",
+        "dictionary": "sein",
+        "meaning": "her"
+    },
+    {
+        "text": "Wegs ",
+        "dictionary": "der Weg",
+        "meaning": "path"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "sagte ",
+        "dictionary": "sagen",
+        "meaning": "said"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "begegnet ",
+        "dictionary": "begegnen",
+        "meaning": "met"
+    },
+    {
+        "text": "wäre, ",
+        "dictionary": "sein",
+        "meaning": "would be"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "who"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "to her"
+    },
+    {
+        "text": "guten Tag ",
+        "dictionary": "guten Tag",
+        "meaning": "hello"
+    },
+    {
+        "text": "gewünscht, ",
+        "dictionary": "wünschen",
+        "meaning": "wished"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "bös ",
+        "dictionary": "böse",
+        "meaning": "wickedly"
+    },
+    {
+        "text": "aus ",
+        "dictionary": "aus",
+        "meaning": "from"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Augen ",
+        "dictionary": "das Auge",
+        "meaning": "eyes"
+    },
+    {
+        "text": "geguckt ",
+        "dictionary": "gucken",
+        "meaning": "looked"
+    },
+    {
+        "text": "hätte: ",
+        "dictionary": "haben",
+        "meaning": "would have"
+    },
+    {
+        "text": "„wenns ",
+        "dictionary": "wenn es",
+        "meaning": "if it"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "auf ",
+        "dictionary": "auf",
+        "meaning": "on"
+    },
+    {
+        "text": "offner ",
+        "dictionary": "offen",
+        "meaning": "public"
+    },
+    {
+        "text": "Straße ",
+        "dictionary": "die Straße",
+        "meaning": "street"
+    },
+    {
+        "text": "gewesen ",
+        "dictionary": "sein",
+        "meaning": "been"
+    },
+    {
+        "text": "wäre, ",
+        "dictionary": "sein",
+        "meaning": "would be"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "hätte ",
+        "dictionary": "haben",
+        "meaning": "would have"
+    },
+    {
+        "text": "mich ",
+        "dictionary": "ich",
+        "meaning": "me"
+    },
+    {
+        "text": "gefressen.“ ",
+        "dictionary": "fressen",
+        "meaning": "eaten"
+    },
+    {
+        "text": "„Komm,“ ",
+        "dictionary": "kommen",
+        "meaning": "come"
+    },
+    {
+        "text": "sagte ",
+        "dictionary": "sagen",
+        "meaning": "said"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "„wir ",
+        "dictionary": "wir",
+        "meaning": "we"
+    },
+    {
+        "text": "wollen ",
+        "dictionary": "wollen",
+        "meaning": "want"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Thüre ",
+        "dictionary": "die Tür",
+        "meaning": "door"
+    },
+    {
+        "text": "verschließen, ",
+        "dictionary": "verschließen",
+        "meaning": "lock"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "herein ",
+        "dictionary": "herein",
+        "meaning": "in"
+    },
+    {
+        "text": "kann.“ ",
+        "dictionary": "können",
+        "meaning": "can"
+    },
+    {
+        "text": "Bald ",
+        "dictionary": "bald",
+        "meaning": "soon"
+    },
+    {
+        "text": "darnach ",
+        "dictionary": "danach",
+        "meaning": "toward that"
+    },
+    {
+        "text": "klopfte ",
+        "dictionary": "anklopfen",
+        "meaning": "knocked"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "an ",
+        "included_in": -3
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "rief ",
+        "dictionary": "rufen",
+        "meaning": "called"
+    },
+    {
+        "text": "„mach ",
+        "dictionary": "aufmachen",
+        "meaning": "open up"
+    },
+    {
+        "text": "auf, ",
+        "included_in": -1
+    },
+    {
+        "text": "Großmutter, ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "bin ",
+        "dictionary": "sein",
+        "meaning": "am"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Rothkäppchen, ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "bring ",
+        "dictionary": "bringen",
+        "meaning": "take"
+    },
+    {
+        "text": "dir ",
+        "dictionary": "du",
+        "meaning": "to you"
+    },
+    {
+        "text": "Gebackenes.“ ",
+        "dictionary": "das Gebackene",
+        "meaning": "baked treats"
+    },
+    {
+        "text": "Sie ",
+        "dictionary": "sie",
+        "meaning": "they"
+    },
+    {
+        "text": "schwiegen ",
+        "dictionary": "schweigen",
+        "meaning": "remained silent"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "still ",
+        "dictionary": "still",
+        "meaning": "quiet"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "machten ",
+        "dictionary": "aufmachen",
+        "meaning": "opened"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Thüre ",
+        "dictionary": "die Tür",
+        "meaning": "door"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "auf: ",
+        "included_in": -4
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "schlich ",
+        "dictionary": "schleichen",
+        "meaning": "crept"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Graukopf ",
+        "dictionary": "der Graukopf",
+        "meaning": "gray-headed fellow"
+    },
+    {
+        "text": "etlichemal ",
+        "dictionary": "etlichemal",
+        "meaning": "several times"
+    },
+    {
+        "text": "um ",
+        "dictionary": "um",
+        "meaning": "in order to"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Haus, ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "sprang ",
+        "dictionary": "springen",
+        "meaning": "sprang"
+    },
+    {
+        "text": "endlich ",
+        "dictionary": "endlich",
+        "meaning": "finally"
+    },
+    {
+        "text": "aufs ",
+        "dictionary": "auf das",
+        "meaning": "to the"
+    },
+    {
+        "text": "Dach ",
+        "dictionary": "das Dach",
+        "meaning": "roof"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wollte ",
+        "dictionary": "wollen",
+        "meaning": "wanted"
+    },
+    {
+        "text": "warten ",
+        "dictionary": "warten",
+        "meaning": "wait"
+    },
+    {
+        "text": "bis ",
+        "dictionary": "bis",
+        "meaning": "until"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "Abends ",
+        "dictionary": "abends",
+        "meaning": "in the evening"
+    },
+    {
+        "text": "nach ",
+        "dictionary": "nach",
+        "meaning": "to"
+    },
+    {
+        "text": "Haus ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "gienge, ",
+        "dictionary": "gehen",
+        "meaning": "went"
+    },
+    {
+        "text": "dann ",
+        "dictionary": "dann",
+        "meaning": "then"
+    },
+    {
+        "text": "wollte ",
+        "dictionary": "wollen",
+        "meaning": "wanted"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "her"
+    },
+    {
+        "text": "nachschleichen ",
+        "dictionary": "nachschleichen",
+        "meaning": "follow stealthily"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wollts ",
+        "dictionary": "wollte es",
+        "meaning": "wanted to ... her"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Dunkelheit ",
+        "dictionary": "die Dunkelheit",
+        "meaning": "darkness"
+    },
+    {
+        "text": "fressen. ",
+        "dictionary": "fressen",
+        "meaning": "eat"
+    },
+    {
+        "text": "Aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Großmutter ",
+        "dictionary": "die Großmutter",
+        "meaning": "grandmother"
+    },
+    {
+        "text": "merkte ",
+        "dictionary": "merken",
+        "meaning": "realized"
+    },
+    {
+        "text": "was ",
+        "dictionary": "was",
+        "meaning": "what"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "im Sinn ",
+        "dictionary": "im Sinn",
+        "meaning": "in mind"
+    },
+    {
+        "text": "hatte. ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "Nun ",
+        "dictionary": "nun",
+        "meaning": "now"
+    },
+    {
+        "text": "stand ",
+        "dictionary": "stehen",
+        "meaning": "stood"
+    },
+    {
+        "text": "vor ",
+        "dictionary": "vor",
+        "meaning": "before"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Haus ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "großer ",
+        "dictionary": "groß",
+        "meaning": "large"
+    },
+    {
+        "text": "Steintrog, ",
+        "dictionary": "der Steintrog",
+        "meaning": "stone trough"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "sprach ",
+        "dictionary": "sprechen",
+        "meaning": "said"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Kind ",
+        "dictionary": "das Kind",
+        "meaning": "child"
+    },
+    {
+        "text": "„nimm ",
+        "dictionary": "nehmen",
+        "meaning": "take"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Eimer, ",
+        "dictionary": "der Eimer",
+        "meaning": "bucket"
+    },
+    {
+        "text": "Rothkäppchen, ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "gestern ",
+        "dictionary": "gestern",
+        "meaning": "yesterday"
+    },
+    {
+        "text": "hab ",
+        "dictionary": "haben",
+        "meaning": "have"
+    },
+    {
+        "text": "ich ",
+        "dictionary": "ich",
+        "meaning": "I"
+    },
+    {
+        "text": "Würste ",
+        "dictionary": "die Wurst",
+        "meaning": "sausages"
+    },
+    {
+        "text": "gekocht, ",
+        "dictionary": "kochen",
+        "meaning": "boiled"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "trag ",
+        "dictionary": "tragen",
+        "meaning": "carry"
+    },
+    {
+        "text": "das ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wasser, ",
+        "dictionary": "das Wasser",
+        "meaning": "water"
+    },
+    {
+        "text": "worin ",
+        "dictionary": "worin",
+        "meaning": "in which"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "they"
+    },
+    {
+        "text": "gekocht ",
+        "dictionary": "kochen",
+        "meaning": "boiled"
+    },
+    {
+        "text": "sind, ",
+        "dictionary": "sein",
+        "meaning": "were"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Trog.“ ",
+        "dictionary": "der Trog",
+        "meaning": "trough"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "trug ",
+        "dictionary": "tragen",
+        "meaning": "carried"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "lange, ",
+        "dictionary": "lange",
+        "meaning": "a long time"
+    },
+    {
+        "text": "bis ",
+        "dictionary": "bis",
+        "meaning": "until"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "große ",
+        "dictionary": "groß",
+        "meaning": "great"
+    },
+    {
+        "text": "große ",
+        "dictionary": "groß",
+        "meaning": "great"
+    },
+    {
+        "text": "Trog ",
+        "dictionary": "der Trog",
+        "meaning": "trough"
+    },
+    {
+        "text": "ganz ",
+        "dictionary": "ganz",
+        "meaning": "quite"
+    },
+    {
+        "text": "voll ",
+        "dictionary": "voll",
+        "meaning": "full"
+    },
+    {
+        "text": "war. ",
+        "dictionary": "sein",
+        "meaning": "was"
+    },
+    {
+        "text": "Da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "stieg ",
+        "dictionary": "steigen",
+        "meaning": "rose"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Geruch ",
+        "dictionary": "der Geruch",
+        "meaning": "smell"
+    },
+    {
+        "text": "von ",
+        "dictionary": "von",
+        "meaning": "of"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Würsten ",
+        "dictionary": "die Wurst",
+        "meaning": "sausages"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Wolf ",
+        "dictionary": "der Wolf",
+        "meaning": "wolf"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "die ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Nase, ",
+        "dictionary": "die Nase",
+        "meaning": "nose"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "schnupperte ",
+        "dictionary": "schnuppern",
+        "meaning": "sniffed"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "guckte ",
+        "dictionary": "hinabgucken",
+        "meaning": "looked down"
+    },
+    {
+        "text": "hinab, ",
+        "included_in": -1
+    },
+    {
+        "text": "endlich ",
+        "dictionary": "endlich",
+        "meaning": "finally"
+    },
+    {
+        "text": "machte ",
+        "dictionary": "machen",
+        "meaning": "made"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "Hals ",
+        "dictionary": "der Hals",
+        "meaning": "neck"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "lang, ",
+        "dictionary": "lang",
+        "meaning": "long"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "sich ",
+        "dictionary": "sich",
+        "meaning": "himself"
+    },
+    {
+        "text": "nicht ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "mehr ",
+        "dictionary": "mehr",
+        "meaning": "more"
+    },
+    {
+        "text": "halten ",
+        "dictionary": "halten",
+        "meaning": "hold"
+    },
+    {
+        "text": "konnte, ",
+        "dictionary": "können",
+        "meaning": "could"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "anfieng ",
+        "dictionary": "anfangen",
+        "meaning": "began"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "rutschen: ",
+        "dictionary": "rutschen",
+        "meaning": "slide"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "so"
+    },
+    {
+        "text": "rutschte ",
+        "dictionary": "rutschen",
+        "meaning": "slid"
+    },
+    {
+        "text": "er ",
+        "dictionary": "er",
+        "meaning": "he"
+    },
+    {
+        "text": "vom ",
+        "dictionary": "von dem",
+        "meaning": "from the"
+    },
+    {
+        "text": "Dach ",
+        "dictionary": "das Dach",
+        "meaning": "roof"
+    },
+    {
+        "text": "herab, ",
+        "dictionary": "herab",
+        "meaning": "down"
+    },
+    {
+        "text": "gerade ",
+        "dictionary": "gerade",
+        "meaning": "just"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "in"
+    },
+    {
+        "text": "den ",
+        "dictionary": "der",
+        "meaning": "the"
+    },
+    {
+        "text": "großen ",
+        "dictionary": "groß",
+        "meaning": "large"
+    },
+    {
+        "text": "Trog ",
+        "dictionary": "der Trog",
+        "meaning": "trough"
+    },
+    {
+        "text": "hinein ",
+        "dictionary": "hinein",
+        "meaning": "in"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "ertrank. ",
+        "dictionary": "ertrinken",
+        "meaning": "drowned"
+    },
+    {
+        "text": "Rothkäppchen ",
+        "dictionary": "Rotkäppchen",
+        "meaning": "Little Red Riding Hood"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "gieng ",
+        "dictionary": "gehen",
+        "meaning": "went"
+    },
+    {
+        "text": "fröhlich ",
+        "dictionary": "fröhlich",
+        "meaning": "happily"
+    },
+    {
+        "text": "nach ",
+        "dictionary": "nach",
+        "meaning": "after"
+    },
+    {
+        "text": "Haus, ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "that ",
+        "dictionary": "tun",
+        "meaning": "did"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "es",
+        "meaning": "her"
+    },
+    {
+        "text": "niemand ",
+        "dictionary": "niemand",
+        "meaning": "nobody"
+    },
+    {
+        "text": "etwas ",
+        "dictionary": "etwas",
+        "meaning": "anything"
+    },
+    {
+        "text": "zu Leid.\n",
+        "dictionary": "zuleide",
+        "meaning": "harm"
+    }
+]
