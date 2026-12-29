@@ -1,0 +1,929 @@
+[
+    {
+        "text": "Es war einmal ",
+        "dictionary": "es war einmal",
+        "meaning": "once upon a time there was"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "a"
+    },
+    {
+        "text": "armes, ",
+        "dictionary": "arm",
+        "meaning": "poor"
+    },
+    {
+        "text": "frommes ",
+        "dictionary": "fromm",
+        "meaning": "pious"
+    },
+    {
+        "text": "Mädchen, ",
+        "dictionary": "das Mädchen",
+        "meaning": "girl"
+    },
+    {
+        "text": "das ",
+        "dictionary": "das",
+        "meaning": "who"
+    },
+    {
+        "text": "lebte ",
+        "dictionary": "leben",
+        "meaning": "lived"
+    },
+    {
+        "text": "mit ",
+        "dictionary": "mit",
+        "meaning": "with"
+    },
+    {
+        "text": "seiner ",
+        "dictionary": "sein",
+        "meaning": "her"
+    },
+    {
+        "text": "Mutter ",
+        "dictionary": "die Mutter",
+        "meaning": "mother"
+    },
+    {
+        "text": "allein, ",
+        "dictionary": "allein",
+        "meaning": "alone"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "they"
+    },
+    {
+        "text": "hatten ",
+        "dictionary": "haben",
+        "meaning": "had"
+    },
+    {
+        "text": "nichts mehr ",
+        "dictionary": "nichts mehr",
+        "meaning": "nothing left"
+    },
+    {
+        "text": "zu essen. ",
+        "dictionary": "essen",
+        "meaning": "to eat"
+    },
+    {
+        "text": "Da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "ging ",
+        "dictionary": "hinausgehen",
+        "meaning": "went out"
+    },
+    {
+        "text": "das Kind ",
+        "dictionary": "das Kind",
+        "meaning": "the child"
+    },
+    {
+        "text": "hinaus ",
+        "included_in": -2
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "into"
+    },
+    {
+        "text": "den Wald, ",
+        "dictionary": "der Wald",
+        "meaning": "the forest"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "begegnete ",
+        "dictionary": "begegnen",
+        "meaning": "met"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "ihm",
+        "meaning": "her (the child)"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "there"
+    },
+    {
+        "text": "eine ",
+        "dictionary": "ein",
+        "meaning": "an"
+    },
+    {
+        "text": "alte ",
+        "dictionary": "alt",
+        "meaning": "old"
+    },
+    {
+        "text": "Frau, ",
+        "dictionary": "die Frau",
+        "meaning": "woman"
+    },
+    {
+        "text": "die ",
+        "dictionary": "die",
+        "meaning": "who"
+    },
+    {
+        "text": "wußte ",
+        "dictionary": "wissen",
+        "meaning": "knew of"
+    },
+    {
+        "text": "seinen ",
+        "dictionary": "sein",
+        "meaning": "her"
+    },
+    {
+        "text": "Jammer ",
+        "dictionary": "der Jammer",
+        "meaning": "misery"
+    },
+    {
+        "text": "schon ",
+        "dictionary": "schon",
+        "meaning": "already"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "schenkte ",
+        "dictionary": "schenken",
+        "meaning": "gave as a gift"
+    },
+    {
+        "text": "ihm ",
+        "dictionary": "ihm",
+        "meaning": "her"
+    },
+    {
+        "text": "ein Töpfchen, ",
+        "dictionary": "das Töpfchen",
+        "meaning": "a little pot"
+    },
+    {
+        "text": "zu ",
+        "dictionary": "zu",
+        "meaning": "to"
+    },
+    {
+        "text": "dem ",
+        "dictionary": "der",
+        "meaning": "which"
+    },
+    {
+        "text": "sollt ",
+        "dictionary": "sollen",
+        "meaning": "was supposed to"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she (the child)"
+    },
+    {
+        "text": "sagen: ",
+        "dictionary": "sagen",
+        "meaning": "say"
+    },
+    {
+        "text": "\"Töpfchen, ",
+        "dictionary": "das Töpfchen",
+        "meaning": "little pot"
+    },
+    {
+        "text": "koche\", ",
+        "dictionary": "kochen",
+        "meaning": "cook!"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "then"
+    },
+    {
+        "text": "kochte ",
+        "dictionary": "kochen",
+        "meaning": "cooked"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "guten, ",
+        "dictionary": "gut",
+        "meaning": "good"
+    },
+    {
+        "text": "süßen ",
+        "dictionary": "süß",
+        "meaning": "sweet"
+    },
+    {
+        "text": "Hirsebrei, ",
+        "dictionary": "der Hirsebrei",
+        "meaning": "millet porridge"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wenn ",
+        "dictionary": "wenn",
+        "meaning": "when"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "she (the child)"
+    },
+    {
+        "text": "sagte: ",
+        "dictionary": "sagen",
+        "meaning": "said"
+    },
+    {
+        "text": "\"Töpfchen, ",
+        "dictionary": "das Töpfchen",
+        "meaning": "little pot"
+    },
+    {
+        "text": "steh\", ",
+        "dictionary": "stehen",
+        "meaning": "stop!"
+    },
+    {
+        "text": "so ",
+        "dictionary": "so",
+        "meaning": "then"
+    },
+    {
+        "text": "hörte ",
+        "dictionary": "aufhören",
+        "meaning": "stopped"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "wieder ",
+        "dictionary": "wieder",
+        "meaning": "again"
+    },
+    {
+        "text": "auf ",
+        "included_in": -3
+    },
+    {
+        "text": "zu kochen.\n",
+        "dictionary": "kochen",
+        "meaning": "cooking"
+    },
+    {
+        "text": "Das Mädchen ",
+        "dictionary": "das Mädchen",
+        "meaning": "the girl"
+    },
+    {
+        "text": "brachte ",
+        "dictionary": "heimbringen",
+        "meaning": "brought home"
+    },
+    {
+        "text": "den Topf ",
+        "dictionary": "der Topf",
+        "meaning": "the pot"
+    },
+    {
+        "text": "seiner ",
+        "dictionary": "sein",
+        "meaning": "to her"
+    },
+    {
+        "text": "Mutter ",
+        "dictionary": "die Mutter",
+        "meaning": "mother"
+    },
+    {
+        "text": "heim, ",
+        "included_in": -4
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "nun ",
+        "dictionary": "nun",
+        "meaning": "now"
+    },
+    {
+        "text": "waren ",
+        "dictionary": "sein",
+        "meaning": "were"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "they"
+    },
+    {
+        "text": "ihrer ",
+        "dictionary": "ihr",
+        "meaning": "their"
+    },
+    {
+        "text": "Armut ",
+        "dictionary": "die Armut",
+        "meaning": "poverty"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "ihres ",
+        "dictionary": "ihr",
+        "meaning": "their"
+    },
+    {
+        "text": "Hungers ",
+        "dictionary": "der Hunger",
+        "meaning": "hunger"
+    },
+    {
+        "text": "ledig ",
+        "dictionary": "ledig",
+        "meaning": "free of"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "aßen ",
+        "dictionary": "essen",
+        "meaning": "ate"
+    },
+    {
+        "text": "süßen ",
+        "dictionary": "süß",
+        "meaning": "sweet"
+    },
+    {
+        "text": "Brei, ",
+        "dictionary": "der Brei",
+        "meaning": "porridge"
+    },
+    {
+        "text": "sooft ",
+        "dictionary": "sooft",
+        "meaning": "as often as"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "they"
+    },
+    {
+        "text": "wollten.\n",
+        "dictionary": "wollen",
+        "meaning": "wanted"
+    },
+    {
+        "text": "Auf eine Zeit ",
+        "dictionary": "auf eine Zeit",
+        "meaning": "one day"
+    },
+    {
+        "text": "war ",
+        "dictionary": "ausgehen",
+        "meaning": "had gone out"
+    },
+    {
+        "text": "das Mädchen ",
+        "dictionary": "das Mädchen",
+        "meaning": "the girl"
+    },
+    {
+        "text": "ausgegangen, ",
+        "included_in": -2
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "sprach ",
+        "dictionary": "sprechen",
+        "meaning": "said"
+    },
+    {
+        "text": "die Mutter: ",
+        "dictionary": "die Mutter",
+        "meaning": "the mother"
+    },
+    {
+        "text": "\"Töpfchen, ",
+        "dictionary": "das Töpfchen",
+        "meaning": "little pot"
+    },
+    {
+        "text": "koche\", ",
+        "dictionary": "kochen",
+        "meaning": "cook!"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "kocht ",
+        "dictionary": "kochen",
+        "meaning": "starts cooking"
+    },
+    {
+        "text": "es, ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "ißt sich satt; ",
+        "dictionary": "sich satt essen",
+        "meaning": "eats her fill"
+    },
+    {
+        "text": "nun ",
+        "dictionary": "nun",
+        "meaning": "now"
+    },
+    {
+        "text": "will ",
+        "dictionary": "wollen",
+        "meaning": "wants"
+    },
+    {
+        "text": "sie, ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "daß ",
+        "dictionary": "dass",
+        "meaning": "that"
+    },
+    {
+        "text": "das Töpfchen ",
+        "dictionary": "das Töpfchen",
+        "meaning": "the little pot"
+    },
+    {
+        "text": "wieder ",
+        "dictionary": "wieder",
+        "meaning": "again"
+    },
+    {
+        "text": "aufhören ",
+        "dictionary": "aufhören",
+        "meaning": "stop"
+    },
+    {
+        "text": "soll, ",
+        "dictionary": "sollen",
+        "meaning": "should"
+    },
+    {
+        "text": "aber ",
+        "dictionary": "aber",
+        "meaning": "but"
+    },
+    {
+        "text": "sie ",
+        "dictionary": "sie",
+        "meaning": "she"
+    },
+    {
+        "text": "weiß ",
+        "dictionary": "wissen",
+        "meaning": "knows"
+    },
+    {
+        "text": "das Wort ",
+        "dictionary": "das Wort",
+        "meaning": "the word"
+    },
+    {
+        "text": "nicht. ",
+        "dictionary": "nicht",
+        "meaning": "not"
+    },
+    {
+        "text": "Also ",
+        "dictionary": "also",
+        "meaning": "so"
+    },
+    {
+        "text": "kocht ",
+        "dictionary": "fortkochen",
+        "meaning": "keeps cooking"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "fort, ",
+        "included_in": -2
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "der Brei ",
+        "dictionary": "der Brei",
+        "meaning": "the porridge"
+    },
+    {
+        "text": "steigt ",
+        "dictionary": "steigen",
+        "meaning": "rises"
+    },
+    {
+        "text": "über ",
+        "dictionary": "über … hinaus",
+        "meaning": "over and beyond"
+    },
+    {
+        "text": "den Rand ",
+        "dictionary": "der Rand",
+        "meaning": "the rim"
+    },
+    {
+        "text": "hinaus ",
+        "included_in": -2
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "kocht ",
+        "dictionary": "kochen",
+        "meaning": "cooks"
+    },
+    {
+        "text": "immerzu, ",
+        "dictionary": "immerzu",
+        "meaning": "without stopping"
+    },
+    {
+        "text": "die Küche ",
+        "dictionary": "die Küche",
+        "meaning": "the kitchen"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "das ",
+        "dictionary": "das",
+        "meaning": "the"
+    },
+    {
+        "text": "ganze ",
+        "dictionary": "ganz",
+        "meaning": "whole"
+    },
+    {
+        "text": "Haus ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "voll ",
+        "dictionary": "voll",
+        "meaning": "full"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "das ",
+        "dictionary": "das",
+        "meaning": "the"
+    },
+    {
+        "text": "zweite ",
+        "dictionary": "zweite",
+        "meaning": "second"
+    },
+    {
+        "text": "Haus ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "dann ",
+        "dictionary": "dann",
+        "meaning": "then"
+    },
+    {
+        "text": "die Straße, ",
+        "dictionary": "die Straße",
+        "meaning": "the street"
+    },
+    {
+        "text": "als ",
+        "dictionary": "als",
+        "meaning": "as if"
+    },
+    {
+        "text": "wollt's ",
+        "dictionary": "wollen + es",
+        "meaning": "it wanted to"
+    },
+    {
+        "text": "die ",
+        "dictionary": "die",
+        "meaning": "the"
+    },
+    {
+        "text": "ganze ",
+        "dictionary": "ganz",
+        "meaning": "whole"
+    },
+    {
+        "text": "Welt ",
+        "dictionary": "die Welt",
+        "meaning": "world"
+    },
+    {
+        "text": "satt machen, ",
+        "dictionary": "satt machen",
+        "meaning": "feed until full"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "ist ",
+        "dictionary": "sein",
+        "meaning": "there is"
+    },
+    {
+        "text": "die ",
+        "dictionary": "die",
+        "meaning": "the"
+    },
+    {
+        "text": "größte ",
+        "dictionary": "groß",
+        "meaning": "greatest"
+    },
+    {
+        "text": "Not, ",
+        "dictionary": "die Not",
+        "meaning": "distress"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "kein Mensch ",
+        "dictionary": "kein Mensch",
+        "meaning": "no one"
+    },
+    {
+        "text": "weiß sich ",
+        "dictionary": "sich zu helfen wissen",
+        "meaning": "knows what to do"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "in this situation"
+    },
+    {
+        "text": "zu helfen. ",
+        "included_in": -2
+    },
+    {
+        "text": "Endlich, ",
+        "dictionary": "endlich",
+        "meaning": "at last"
+    },
+    {
+        "text": "wie ",
+        "dictionary": "wie",
+        "meaning": "when"
+    },
+    {
+        "text": "nur noch ",
+        "dictionary": "nur noch",
+        "meaning": "only"
+    },
+    {
+        "text": "ein ",
+        "dictionary": "ein",
+        "meaning": "one"
+    },
+    {
+        "text": "einziges ",
+        "dictionary": "einzig",
+        "meaning": "single"
+    },
+    {
+        "text": "Haus ",
+        "dictionary": "das Haus",
+        "meaning": "house"
+    },
+    {
+        "text": "übrig ist, ",
+        "dictionary": "übrig sein",
+        "meaning": "is left"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "kommt ",
+        "dictionary": "heimkommen",
+        "meaning": "comes home"
+    },
+    {
+        "text": "das Kind ",
+        "dictionary": "das Kind",
+        "meaning": "the child"
+    },
+    {
+        "text": "heim ",
+        "included_in": -2
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "spricht ",
+        "dictionary": "sprechen",
+        "meaning": "says"
+    },
+    {
+        "text": "nur: ",
+        "dictionary": "nur",
+        "meaning": "simply"
+    },
+    {
+        "text": "\"Töpfchen, ",
+        "dictionary": "das Töpfchen",
+        "meaning": "little pot"
+    },
+    {
+        "text": "steh\", ",
+        "dictionary": "stehen",
+        "meaning": "stop!"
+    },
+    {
+        "text": "da ",
+        "dictionary": "da",
+        "meaning": "then"
+    },
+    {
+        "text": "steht ",
+        "dictionary": "stehen",
+        "meaning": "stops"
+    },
+    {
+        "text": "es ",
+        "dictionary": "es",
+        "meaning": "it"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "hört auf ",
+        "dictionary": "aufhören",
+        "meaning": "ceases"
+    },
+    {
+        "text": "zu kochen, ",
+        "dictionary": "kochen",
+        "meaning": "cooking"
+    },
+    {
+        "text": "und ",
+        "dictionary": "und",
+        "meaning": "and"
+    },
+    {
+        "text": "wer ",
+        "dictionary": "wer",
+        "meaning": "whoever"
+    },
+    {
+        "text": "wieder ",
+        "dictionary": "wieder",
+        "meaning": "back"
+    },
+    {
+        "text": "in ",
+        "dictionary": "in",
+        "meaning": "into"
+    },
+    {
+        "text": "die Stadt ",
+        "dictionary": "die Stadt",
+        "meaning": "the town"
+    },
+    {
+        "text": "wollte, ",
+        "dictionary": "wollen",
+        "meaning": "wanted to go"
+    },
+    {
+        "text": "der ",
+        "dictionary": "der",
+        "meaning": "that person"
+    },
+    {
+        "text": "mußte ",
+        "dictionary": "müssen",
+        "meaning": "had to"
+    },
+    {
+        "text": "sich durchessen.\n",
+        "dictionary": "sich durchessen",
+        "meaning": "eat their way through"
+    }
+]

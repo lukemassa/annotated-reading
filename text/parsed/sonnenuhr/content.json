@@ -25,6 +25,10 @@
         "meaning": "sunny"
     },
     {
+        "text": "Stunden ",
+        "included_in": -2
+    },
+    {
         "text": "nur.",
         "dictionary": "nur",
         "meaning": "only"

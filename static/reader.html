@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Annotated Reading</title>
+    <style>
+        body {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+            font-family: Georgia, serif;
+        }
+
+        #reader {
+            font-size: 24px;
+            line-height: 1.8;
+            white-space: pre-wrap;
+        }
+
+        #reader span {
+            cursor: pointer;
+        }
+
+        #reader span.selected {
+            background-color: #ffe69c;
+        }
+
+        #translation {
+            margin-top: 24px;
+            padding: 16px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: system-ui, sans-serif;
+        }
+
+        #dictionary {
+            font-weight: bold;
+        }
+
+        #meaning {
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <p><a href="/">All works</a></p>
+    <div id="reader" lang="de"></div>
+
+    <div id="translation" hidden>
+        <div id="dictionary"></div>
+        <div id="meaning"></div>
+    </div>
+
+    <script>
+        const reader = document.getElementById("reader");
+        const translation = document.getElementById("translation");
+        const dictionary = document.getElementById("dictionary");
+        const meaning = document.getElementById("meaning");
+
+        const groups = new Map();
+        let selected = [];
+
+        function clearSelection() {
+            for (const span of selected) {
+                span.classList.remove("selected");
+            }
+
+            selected = [];
+            dictionary.textContent = "";
+            meaning.textContent = "";
+            translation.hidden = true;
+        }
+
+        document.addEventListener("click", event => {
+            if (!event.target.closest("#reader span, #translation")) {
+                clearSelection();
+            }
+        });
+
+        function selectEntry(group) {
+            const wasSelected = selected === group.spans;
+            clearSelection();
+
+            if (wasSelected) {
+                return;
+            }
+
+            selected = group.spans;
+
+            for (const span of selected) {
+                span.classList.add("selected");
+            }
+
+            dictionary.textContent = group.entry.dictionary;
+            meaning.textContent = group.entry.meaning;
+            translation.hidden = false;
+        }
+
+        async function loadText() {
+            const id = decodeURIComponent(window.location.pathname.split("/").pop());
+            const response = await fetch(`/api/texts/${encodeURIComponent(id)}/content`);
+
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status}`);
+            }
+
+            const entries = await response.json();
+
+            for (const [index, entry] of entries.entries()) {
+                let group;
+
+                if (entry.included_in !== undefined) {
+                    const target = index + entry.included_in;
+                    group = groups.get(target);
+
+                    if (group === undefined) {
+                        throw new Error(`Invalid included_in at entry ${index}`);
+                    }
+                } else {
+                    group = {
+                        entry: entry,
+                        spans: []
+                    };
+
+                    groups.set(index, group);
+                }
+
+                for (const part of entry.text.split(/(\s+)/u)) {
+                    if (!part) continue;
+
+                    if (/^\s+$/u.test(part)) {
+                        reader.appendChild(document.createTextNode(part));
+                        continue;
+                    }
+
+                    const span = document.createElement("span");
+                    span.textContent = part;
+                    span.addEventListener("click", () => {
+                        selectEntry(group);
+                    });
+
+                    group.spans.push(span);
+                    reader.appendChild(span);
+                }
+            }
+        }
+
+        loadText().catch(error => {
+            reader.textContent = `Failed to load text: ${error.message}`;
+        });
+    </script>
+</body>
+</html>
