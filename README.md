@@ -16,8 +16,9 @@ The server loads the library on startup; restart it after adding works.
 
 ## Annotating texts
 
-Put UTF-8 German `.txt` files in `text/raw/`. A filename such as
-`der-susse-brei.txt` becomes the work ID `der-susse-brei`.
+Put UTF-8 German `.txt` files and companion `{id}.metadata.json` files in
+`text/raw/`. A filename such as `der-susse-brei.txt` becomes the work ID
+`der-susse-brei`. The companion file is the source of truth for provenance.
 
 Ask Codex to use the project skill, for example:
 
@@ -33,15 +34,58 @@ annotation command has been removed; no OpenAI API key is needed.
 
 ```text
 text/
-├── raw/{id}.txt
+├── raw/
+│   ├── {id}.txt
+│   └── {id}.metadata.json # Canonical title, author, and source provenance
 └── parsed/{id}/
-    ├── metadata.json    # {"title": "Original-language title"}
+    ├── metadata.json    # Title, author, and source provenance
     └── content.json     # Ordered annotation array
 ```
 
 Drafts belong outside `text/parsed`, for example `text/.staging/{id}`, so the
 server does not discover incomplete works. Existing works are preserved unless
 you request a repair or replacement.
+
+Each raw `{id}.metadata.json` uses a flat format:
+
+```json
+{
+    "title": "Story title",
+    "author": "Author name",
+    "source": "https://example.org/the-exact-text",
+    "rights": "Basis for redistribution, with a supporting link"
+}
+```
+
+Only `title` is required. Omit unavailable `author`, `source`, and `rights` fields
+rather than inserting `"unknown"`. Use `rights` for any relevant edition,
+modification, license, attribution, or geographic details. These notes document
+what is established; validation does not determine legal permission.
+
+The two Grimm stories match the prose on Grimmstories.com apart from paragraph
+layout. Their source links record those matching versions, not proof of the
+original copying location. Rights notes distinguish the public-domain 1857
+Grimm texts from the unestablished license/provenance of the particular modern
+transcriptions. See the linked historical editions in their metadata. No reliable
+original source or authorship was established for the sundial saying or the test
+sentence, so their unavailable fields are omitted. Research did not change prose
+or annotations.
+
+The annotation skill starts new drafts using:
+
+```sh
+go run ./cmd/prepare WORK_ID
+```
+
+This requires the source `.txt` and companion metadata file, then copies the
+metadata verbatim into `text/.staging/WORK_ID/metadata.json`. It does not generate
+annotations or overwrite existing drafts. The skill writes only `content.json`,
+runs validation, and fixes annotation errors before moving the completed work
+into `text/parsed`. `-raw` and `-staging` can override the preparation directories.
+
+To correct provenance later, edit the raw companion file first, then copy it to
+the existing work's parsed `metadata.json`. Validation compares field values,
+so changes in JSON formatting do not count as metadata drift.
 
 ## Validating annotations
 
@@ -60,7 +104,9 @@ unsuccessfully if any checked work fails. With no IDs it checks directories unde
 
 Validation requires:
 
-- A nonempty title and at least one entry.
+- A nonempty title. Author, source, and rights are optional strings.
+- Parsed metadata matching the raw companion metadata.
+- At least one annotation entry.
 - Nonempty entry text whose concatenation reproduces the source exactly,
   including punctuation, whitespace, Unicode, and the final newline.
 - Nonempty dictionary forms and English contextual meanings on primary entries.

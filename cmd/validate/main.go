@@ -25,6 +25,29 @@ type annotation struct {
 	Entries []entry `json:"entries"`
 }
 
+type metadata struct {
+	Title  string `json:"title"`
+	Author string `json:"author,omitempty"`
+	Source string `json:"source,omitempty"`
+	Rights string `json:"rights,omitempty"`
+}
+
+func validateMetadata(m metadata) error {
+	if strings.TrimSpace(m.Title) == "" {
+		return errors.New("metadata: missing title")
+	}
+	for _, field := range []struct{ name, value string }{
+		{"author", m.Author},
+		{"source", m.Source},
+		{"rights", m.Rights},
+	} {
+		if field.value != "" && strings.TrimSpace(field.value) == "" {
+			return fmt.Errorf("metadata: blank %s; omit unavailable fields", field.name)
+		}
+	}
+	return nil
+}
+
 func validate(source string, a annotation) error {
 	if strings.TrimSpace(a.Title) == "" {
 		return errors.New("missing title")
@@ -111,11 +134,22 @@ func validateWork(rawDir, parsedDir, id string) error {
 	if !utf8.Valid(source) || len(bytes.TrimSpace(source)) == 0 {
 		return errors.New("source must be nonempty UTF-8 text")
 	}
-	var meta struct {
-		Title string `json:"title"`
-	}
+	var meta metadata
 	if err := readJSON(filepath.Join(parsedDir, id, "metadata.json"), &meta); err != nil {
 		return err
+	}
+	if err := validateMetadata(meta); err != nil {
+		return err
+	}
+	var rawMeta metadata
+	if err := readJSON(filepath.Join(rawDir, id+".metadata.json"), &rawMeta); err != nil {
+		return err
+	}
+	if err := validateMetadata(rawMeta); err != nil {
+		return fmt.Errorf("raw %w", err)
+	}
+	if meta != rawMeta {
+		return errors.New("parsed metadata differs from raw companion metadata; copy the raw metadata to metadata.json")
 	}
 	var entries []entry
 	if err := readJSON(filepath.Join(parsedDir, id, "content.json"), &entries); err != nil {

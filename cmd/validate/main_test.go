@@ -73,13 +73,36 @@ func TestValidateWork(t *testing.T) {
 	source := "Wir fangen die Party an.\n"
 	write(filepath.Join(raw, "party.txt"), []byte(source))
 	write(filepath.Join(work, "metadata.json"), []byte(`{"title":"Die Party"}`))
+	write(filepath.Join(raw, "party.metadata.json"), []byte(`{"title":"Die Party"}`))
 	data, _ := json.Marshal(sample().Entries)
 	write(filepath.Join(work, "content.json"), data)
 	if err := run(raw, parsed, nil, io.Discard); err != nil {
 		t.Fatal(err)
 	}
+	metaPath := filepath.Join(work, "metadata.json")
+	original, err := os.ReadFile(metaPath)
+	if err != nil {
+		t.Fatal(err)
+	}
+	write(metaPath, []byte(strings.Replace(string(original), "Die Party", "Changed title", 1)))
+	if err := validateWork(raw, parsed, "party"); err == nil || !strings.Contains(err.Error(), "differs from raw") {
+		t.Fatalf("expected metadata drift error, got %v", err)
+	}
+	write(metaPath, []byte(`{"title":"Die Party","source":"https://example.org/different"}`))
+	if err := validateWork(raw, parsed, "party"); err == nil || !strings.Contains(err.Error(), "differs from raw") {
+		t.Fatalf("expected provenance drift error, got %v", err)
+	}
+	write(metaPath, original)
+	rawMetaPath := filepath.Join(raw, "party.metadata.json")
+	if err := os.Remove(rawMetaPath); err != nil {
+		t.Fatal(err)
+	}
+	if err := validateWork(raw, parsed, "party"); err == nil {
+		t.Fatal("accepted missing raw metadata")
+	}
+	write(rawMetaPath, original)
 	write(filepath.Join(raw, "party.txt"), []byte(strings.TrimSuffix(source, "\n")))
-	err := validateWork(raw, parsed, "party")
+	err = validateWork(raw, parsed, "party")
 	if err == nil || !strings.Contains(err.Error(), "text mismatch at byte") {
 		t.Fatalf("expected mismatch diagnostic, got %v", err)
 	}
@@ -103,5 +126,40 @@ func TestUnicodeMismatch(t *testing.T) {
 	err := textMismatch("süß\n", "süß")
 	if !strings.Contains(err.Error(), `expected "süß\n"`) {
 		t.Fatal(err)
+	}
+}
+
+func TestMetadata(t *testing.T) {
+	for _, tc := range []struct {
+		name  string
+		data  string
+		valid bool
+	}{
+		{"title only", `{"title":"Die Party"}`, true},
+		{"full metadata", `{"title":"Die Party","author":"Example author","source":"https://example.org/story","rights":"Used with permission"}`, true},
+		{"missing title", `{}`, false},
+		{"blank title", `{"title":" "}`, false},
+		{"null title", `{"title":null}`, false},
+		{"blank author", `{"title":"Test","author":" "}`, false},
+		{"blank source", `{"title":"Test","source":" "}`, false},
+		{"blank rights", `{"title":"Test","rights":" "}`, false},
+		{"old nested source", `{"title":"Test","source":{"url":"https://example.org"}}`, false},
+		{"wrong field type", `{"title":"Test","author":42}`, false},
+		{"unknown field", `{"title":"Test","edition":"1857"}`, false},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			path := filepath.Join(t.TempDir(), "metadata.json")
+			if err := os.WriteFile(path, []byte(tc.data), 0644); err != nil {
+				t.Fatal(err)
+			}
+			var m metadata
+			err := readJSON(path, &m)
+			if err == nil {
+				err = validateMetadata(m)
+			}
+			if (err == nil) != tc.valid {
+				t.Fatalf("valid=%v, error=%v", tc.valid, err)
+			}
+		})
 	}
 }
