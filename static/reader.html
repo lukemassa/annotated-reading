@@ -2,153 +2,277 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Annotated Reading</title>
     <style>
+        * { box-sizing: border-box; }
+
+        html, body {
+            margin: 0;
+            height: 100%;
+            overflow: hidden;
+        }
+
         body {
+            height: 100dvh;
             max-width: 700px;
-            margin: 40px auto;
-            padding: 0 20px;
+            margin-inline: auto;
+            padding: max(12px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
+                max(12px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
             font-family: Georgia, serif;
         }
 
+        header, #translation, nav { flex-shrink: 0; }
+        header, #translation, nav { font-family: system-ui, sans-serif; }
+        header a { display: inline-block; padding-block: 8px; }
+
         #reader {
+            flex: 1;
+            min-height: 0;
+            overflow: hidden;
             font-size: 24px;
             line-height: 1.8;
             white-space: pre-wrap;
+            overflow-wrap: anywhere;
         }
 
-        #reader span {
+        #reader [data-group] { cursor: pointer; }
+        #reader .selected { background-color: #ffe69c; }
+
+        #translation {
+            padding: 12px 16px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+        #dictionary, #meaning {
+            height: 24px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        #dictionary { font-weight: bold; }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 14px;
+        }
+
+        button {
+            min-height: 44px;
+            padding: 8px 16px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background: white;
+            color: inherit;
+            font: inherit;
             cursor: pointer;
         }
 
-        #reader span.selected {
-            background-color: #ffe69c;
-        }
-
-        #translation {
-            margin-top: 24px;
-            padding: 16px;
-            border: 1px solid #ccc;
-            border-radius: 8px;
-            font-family: system-ui, sans-serif;
-        }
-
-        #dictionary {
-            font-weight: bold;
-        }
-
-        #meaning {
-            margin-top: 4px;
-        }
+        button:disabled { opacity: 0.4; cursor: default; }
+        button:focus-visible, a:focus-visible { outline: 2px solid #826300; outline-offset: 2px; }
     </style>
 </head>
 <body>
-    <p><a href="/">All works</a></p>
-    <div id="reader" lang="de"></div>
+    <header><a href="/">All works</a></header>
+    <main id="reader" lang="de" aria-label="Reading page"><div id="page">Loading…</div></main>
 
-    <div id="translation" hidden>
+    <div id="translation" aria-live="polite" aria-atomic="true">
         <div id="dictionary"></div>
         <div id="meaning"></div>
     </div>
 
+    <nav aria-label="Reading navigation">
+        <button id="previous" type="button" disabled>Previous</button>
+        <span id="page-number" role="status"></span>
+        <button id="next" type="button" disabled>Next</button>
+    </nav>
+
     <script>
         const reader = document.getElementById("reader");
-        const translation = document.getElementById("translation");
+        const page = document.getElementById("page");
         const dictionary = document.getElementById("dictionary");
         const meaning = document.getElementById("meaning");
+        const previous = document.getElementById("previous");
+        const next = document.getElementById("next");
+        const pageNumber = document.getElementById("page-number");
 
         const groups = new Map();
-        let selected = [];
+        let selectedGroup = null;
+        let units = [];
+        let pages = [];
+        let currentPage = 0;
+        let loaded = false;
+        let resizeFrame;
 
         function clearSelection() {
-            for (const span of selected) {
+            for (const span of page.querySelectorAll(".selected")) {
                 span.classList.remove("selected");
             }
-
-            selected = [];
+            selectedGroup = null;
             dictionary.textContent = "";
             meaning.textContent = "";
-            translation.hidden = true;
+            dictionary.removeAttribute("title");
+            meaning.removeAttribute("title");
+        }
+
+        function selectEntry(groupID) {
+            const wasSelected = selectedGroup === groupID;
+            clearSelection();
+            if (wasSelected) return;
+
+            selectedGroup = groupID;
+            for (const span of page.querySelectorAll("[data-group]")) {
+                if (Number(span.dataset.group) === groupID) span.classList.add("selected");
+            }
+            const entry = groups.get(groupID);
+            dictionary.textContent = entry.dictionary;
+            meaning.textContent = entry.meaning;
+            dictionary.title = entry.dictionary;
+            meaning.title = entry.meaning;
         }
 
         document.addEventListener("click", event => {
-            if (!event.target.closest("#reader span, #translation")) {
+            const word = event.target.closest("#page [data-group]");
+            if (word) {
+                selectEntry(Number(word.dataset.group));
+            } else if (!event.target.closest("#translation")) {
                 clearSelection();
             }
         });
 
-        function selectEntry(group) {
-            const wasSelected = selected === group.spans;
-            clearSelection();
+        function makeUnit(text, groupID, start) {
+            const node = document.createElement("span");
+            for (const part of text.split(/(\s+)/u)) {
+                if (!part) continue;
+                if (/^\s+$/u.test(part)) {
+                    node.appendChild(document.createTextNode(part));
+                } else {
+                    const span = document.createElement("span");
+                    span.textContent = part;
+                    span.dataset.group = groupID;
+                    node.appendChild(span);
+                }
+            }
+            return { node, text, groupID, start, end: start + text.length };
+        }
 
-            if (wasSelected) {
+        function showPage(index) {
+            clearSelection();
+            currentPage = index;
+            page.replaceChildren(...pages[index].map(unit => unit.node));
+            previous.disabled = index === 0;
+            next.disabled = index === pages.length - 1;
+            pageNumber.textContent = `${index + 1} / ${pages.length}`;
+        }
+
+        function paginate() {
+            if (!loaded || reader.clientHeight === 0) return;
+            const anchor = pages[currentPage]?.[0]?.start ?? 0;
+            clearSelection();
+            pages = [];
+            let current = [];
+            page.replaceChildren();
+
+            for (let i = 0; i < units.length;) {
+                const unit = units[i];
+                page.appendChild(unit.node);
+                if (page.scrollHeight <= reader.clientHeight) {
+                    current.push(unit);
+                    i++;
+                } else {
+                    unit.node.remove();
+                    if (current.length) {
+                        pages.push(current);
+                        current = [];
+                        page.replaceChildren();
+                    } else {
+                        // A single unusually long entry may need to span pages.
+                        let parts = unit.text.match(/\S+\s*|\s+/gu);
+                        if (parts.length === 1) parts = Array.from(unit.text);
+                        if (parts.length === 1) throw new Error("Screen too short to display text");
+                        let offset = unit.start;
+                        const smaller = parts.map(text => {
+                            const part = makeUnit(text, unit.groupID, offset);
+                            offset += text.length;
+                            return part;
+                        });
+                        units.splice(i, 1, ...smaller);
+                    }
+                }
+            }
+            if (current.length) pages.push(current);
+            if (!pages.length) {
+                page.textContent = "This work is empty.";
                 return;
             }
-
-            selected = group.spans;
-
-            for (const span of selected) {
-                span.classList.add("selected");
-            }
-
-            dictionary.textContent = group.entry.dictionary;
-            meaning.textContent = group.entry.meaning;
-            translation.hidden = false;
+            const index = pages.findIndex(units => units.some(unit => unit.start <= anchor && anchor < unit.end));
+            showPage(Math.max(0, index));
         }
+
+        function showError(error) {
+            loaded = false;
+            clearSelection();
+            page.textContent = `Failed to display text: ${error.message}`;
+            previous.disabled = true;
+            next.disabled = true;
+            pageNumber.textContent = "";
+        }
+
+        previous.addEventListener("click", () => showPage(currentPage - 1));
+        next.addEventListener("click", () => showPage(currentPage + 1));
+        document.addEventListener("keydown", event => {
+            if (event.target.closest("a, button, input, textarea, select")) return;
+            if (event.key === "ArrowLeft" && !previous.disabled) {
+                event.preventDefault();
+                showPage(currentPage - 1);
+            } else if (event.key === "ArrowRight" && !next.disabled) {
+                event.preventDefault();
+                showPage(currentPage + 1);
+            }
+        });
+
+        new ResizeObserver(() => {
+            cancelAnimationFrame(resizeFrame);
+            resizeFrame = requestAnimationFrame(() => {
+                try { paginate(); } catch (error) { showError(error); }
+            });
+        }).observe(reader);
 
         async function loadText() {
             const id = decodeURIComponent(window.location.pathname.split("/").pop());
             const response = await fetch(`/api/texts/${encodeURIComponent(id)}/content`);
-
-            if (!response.ok) {
-                throw new Error(`HTTP ${response.status}`);
-            }
-
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const entries = await response.json();
-
+            let offset = 0;
             for (const [index, entry] of entries.entries()) {
-                let group;
-
+                let groupID = index;
                 if (entry.included_in !== undefined) {
-                    const target = index + entry.included_in;
-                    group = groups.get(target);
-
-                    if (group === undefined) {
+                    groupID = index + entry.included_in;
+                    if (!Number.isInteger(entry.included_in) || entry.included_in >= 0 || !groups.has(groupID)) {
                         throw new Error(`Invalid included_in at entry ${index}`);
                     }
                 } else {
-                    group = {
-                        entry: entry,
-                        spans: []
-                    };
-
-                    groups.set(index, group);
+                    groups.set(index, entry);
                 }
-
-                for (const part of entry.text.split(/(\s+)/u)) {
-                    if (!part) continue;
-
-                    if (/^\s+$/u.test(part)) {
-                        reader.appendChild(document.createTextNode(part));
-                        continue;
-                    }
-
-                    const span = document.createElement("span");
-                    span.textContent = part;
-                    span.addEventListener("click", () => {
-                        selectEntry(group);
-                    });
-
-                    group.spans.push(span);
-                    reader.appendChild(span);
-                }
+                units.push(makeUnit(entry.text, groupID, offset));
+                offset += entry.text.length;
             }
+            await document.fonts.ready;
+            loaded = true;
+            paginate();
         }
 
-        loadText().catch(error => {
-            reader.textContent = `Failed to load text: ${error.message}`;
-        });
+        loadText().catch(showError);
     </script>
 </body>
 </html>
