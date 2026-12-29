@@ -73,8 +73,15 @@ Each entry has:
 Prefer individual words. Group words when an idiom or expression has a more
 useful meaning as a unit. Use infinitives for verbs, base forms for inflected
 words, and articles with German nouns. Attach punctuation and whitespace to
-adjacent words where possible. For a standalone punctuation or whitespace entry,
-use its text as dictionary and a short English description as meaning.
+adjacent words where possible. Opening quotation marks belong to the following
+word or expression; closing quotation marks belong to the preceding word or
+expression. Determine their role from context, including German forms such as
+`»opening … closing«` and `„opening … closing“`, and straight quotes. For example,
+`Augen.\n\n»Was` must split as `"Augen.\n\n"` and `"»Was"`, so tapping the
+previous sentence does not highlight the next sentence's opening quote.
+Preserve the original quote characters and whitespace exactly. For a standalone
+punctuation or whitespace entry, use its text as dictionary and a short English
+description as meaning.
 
 For example, `Wir fangen die Party an.` can be represented as:
 
