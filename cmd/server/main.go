@@ -113,7 +113,7 @@ func handleReader(w http.ResponseWriter, r *http.Request) {
 }
 
 func main() {
-	addr := ":8080"
+	addr := ":8081"
 
 	mux := http.NewServeMux()
 	mux.Handle("/", http.FileServer(http.Dir("static")))
