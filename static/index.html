@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Annotated Reading</title>
+    <style>
+        body {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+            font-family: Georgia, serif;
+        }
+
+        #reader {
+            font-size: 24px;
+            line-height: 1.8;
+            white-space: pre-wrap;
+        }
+
+        #reader span {
+            cursor: pointer;
+        }
+
+        #reader span.selected {
+            background-color: #ffe69c;
+        }
+
+        #translation {
+            margin-top: 24px;
+            padding: 16px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: system-ui, sans-serif;
+        }
+
+        #dictionary {
+            font-weight: bold;
+        }
+
+        #meaning {
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div id="reader" lang="de"></div>
+
+    <div id="translation" hidden>
+        <div id="dictionary"></div>
+        <div id="meaning"></div>
+    </div>
+
+    <script>
+        const reader = document.getElementById("reader");
+        const translation = document.getElementById("translation");
+        const dictionary = document.getElementById("dictionary");
+        const meaning = document.getElementById("meaning");
+
+        const groups = new Map();
+        let selected = [];
+
+        function selectEntry(group) {
+            for (const span of selected) {
+                span.classList.remove("selected");
+            }
+
+            selected = group.spans;
+
+            for (const span of selected) {
+                span.classList.add("selected");
+            }
+
+            dictionary.textContent = group.entry.dictionary;
+            meaning.textContent = group.entry.meaning;
+            translation.hidden = false;
+        }
+
+        async function loadText() {
+            const response = await fetch("/text/test.json");
+
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status}`);
+            }
+
+            const entries = await response.json();
+
+            for (const [index, entry] of entries.entries()) {
+                let group;
+
+                if (entry.included_in !== undefined) {
+                    const target = index + entry.included_in;
+                    group = groups.get(target);
+
+                    if (group === undefined) {
+                        throw new Error(`Invalid included_in at entry ${index}`);
+                    }
+                } else {
+                    group = {
+                        entry: entry,
+                        spans: []
+                    };
+
+                    groups.set(index, group);
+                }
+
+                const text = entry.text.trimEnd();
+                const whitespace = entry.text.slice(text.length);
+
+                const span = document.createElement("span");
+                span.textContent = text;
+                span.addEventListener("click", () => {
+                    selectEntry(group);
+                });
+
+                group.spans.push(span);
+
+                reader.appendChild(span);
+                reader.appendChild(document.createTextNode(whitespace));
+            }
+        }
+
+        loadText().catch(error => {
+            reader.textContent = `Failed to load text: ${error.message}`;
+        });
+    </script>
+</body>
+</html>
