@@ -19,44 +19,46 @@ The server loads the library on startup; restart it after adding works.
 Put UTF-8 German `.txt` files in `text/raw/`. A filename such as
 `der-susse-brei.txt` becomes the work ID `der-susse-brei`.
 
-Set your OpenAI API key in the environment, then run:
-
-```sh
-export OPENAI_API_KEY='your-api-key'
-go run ./cmd/annotate
-```
-
-This sends each unprocessed source text to OpenAI and incurs API usage charges.
-The command uses the Responses API with Structured Outputs and disables response
-storage (`store: false`). It processes files sequentially, with one request per
-work and a ten-minute timeout per request. It does not automatically retry.
-
-The default model is `gpt-6.1-terra`. You can select another model supporting
-Structured Outputs or use different input/output directories:
-
-```sh
-go run ./cmd/annotate -model gpt-6.1-terra -raw text/raw -parsed text/parsed
-```
-
-Existing output paths are skipped without an API call. To regenerate a work,
-move its parsed directory aside first. Failures are logged, processing continues
-with other files, and the command exits unsuccessfully if any work failed.
-Ctrl-C cancels the current request and stops processing.
-
-Successful output is:
+Ask Codex to use the project skill, for example:
 
 ```text
-text/parsed/{id}/
-├── metadata.json    # {"title": "Original-language title"}
-└── content.json     # Ordered annotation array
+Use $annotate-text to annotate text/raw/die-sterntaler.txt.
 ```
 
-The annotation prompt is in `cmd/annotate/prompt.txt`. The model returns a title
-and entries in a schema-constrained envelope; the command writes the title and
-annotation array into their separate files. Optional null fields from the API
-are omitted in the saved entries.
+The skill lives in [.agents/skills/annotate-text/SKILL.md](.agents/skills/annotate-text/SKILL.md).
+If it is not yet visible in an existing chat's skill list, reference that file
+explicitly. Codex creates annotations directly, validates them locally, and
+repairs errors before moving the completed work into the library. The old API
+annotation command has been removed; no OpenAI API key is needed.
 
-Local validation requires:
+```text
+text/
+├── raw/{id}.txt
+└── parsed/{id}/
+    ├── metadata.json    # {"title": "Original-language title"}
+    └── content.json     # Ordered annotation array
+```
+
+Drafts belong outside `text/parsed`, for example `text/.staging/{id}`, so the
+server does not discover incomplete works. Existing works are preserved unless
+you request a repair or replacement.
+
+## Validating annotations
+
+Validate all existing parsed works, or select one or more IDs:
+
+```sh
+go run ./cmd/validate
+go run ./cmd/validate der-susse-brei
+go run ./cmd/validate -parsed text/.staging die-sterntaler
+```
+
+The command reads files without modifying them, reports valid works, and exits
+unsuccessfully if any checked work fails. With no IDs it checks directories under
+`text/parsed`; raw texts without annotations are not errors. Use `-raw` and
+`-parsed` to override the source and annotation directories.
+
+Validation requires:
 
 - A nonempty title and at least one entry.
 - Nonempty entry text whose concatenation reproduces the source exactly,
@@ -64,17 +66,12 @@ Local validation requires:
 - Nonempty dictionary forms and English contextual meanings on primary entries.
 - Negative integer references pointing directly backward to primary entries,
   without chains or dictionary/meaning fields on reference entries.
+- Valid UTF-8, valid JSON, and no unknown JSON fields or trailing JSON values.
 
-Refusals, incomplete responses, malformed output, and validation failures leave
-no parsed work behind. Files are staged beside `text/parsed`, then the completed
-directory is renamed into place. Temporary output is removed on ordinary errors
-or cancellation. An abrupt termination can leave a `.annotate-*` staging folder
-beside the parsed directory; the reader and annotation command ignore it.
-
-Validation checks structure and exact source preservation, not linguistic
-accuracy. Review generated annotations while reading. Each work must fit in one
-model request and its output limit (32,768 tokens); longer works may fail and
-need a future chunking implementation.
+Text mismatch errors report the first differing byte (zero-based), source line
+(one-based), lengths, and surrounding expected/actual text. Escaped newlines make
+whitespace differences visible. Validation checks structure and exact source
+preservation, not linguistic accuracy; review generated annotations while reading.
 
 ## Checks
 
@@ -83,7 +80,4 @@ go test ./...
 go vet ./...
 ```
 
-Tests use a local fake OpenAI API and do not require a key or make paid requests.
-
-API references: [Responses API quickstart](https://developers.openai.com/api/docs/quickstart)
-and [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs).
+Tests are local and do not require network access or API credentials.
