@@ -94,6 +94,42 @@ For example, `Wir fangen die Party an.` can be represented as:
 ]
 ```
 
+### Reflexive expressions
+
+Treat a reflexive verb or idiom and its reflexive pronoun as one selection group.
+This applies to `sich` and inflected forms such as `mich`, `dich`, `uns`, and
+`euch`. Merely putting `sich` in the verb's dictionary form is not sufficient:
+the actual pronoun in the source must highlight with the verb. Include any
+separable verb particle in that same group; keep subjects, auxiliaries, and
+independent complements separate.
+
+Use the earliest member as the primary entry, with the complete dictionary form
+and contextual meaning. Every later member references that primary directly.
+For example, `wunderte sich` can remain two entries with a shared selection:
+
+```json
+[
+    {"text":"wunderte ","dictionary":"sich wundern","meaning":"was surprised"},
+    {"text":"sich ","included_in":-1}
+]
+```
+
+If the pronoun comes first, it becomes the primary, as in `sich daran laben`:
+
+```json
+[
+    {"text":"sich ","dictionary":"sich laben","meaning":"refresh herself"},
+    {"text":"daran ","dictionary":"daran","meaning":"from it"},
+    {"text":"laben","included_in":-2}
+]
+```
+
+Do not link an independent object just because its form could be reflexive:
+`dich` in `ich sehe dich` is a separate object. Before finishing, review every
+dictionary form beginning with `sich ` and other reflexive constructions to
+check that the actual pronoun and all verb particles belong to the group.
+Structural validation cannot detect a missing linguistic relationship.
+
 Every source character belongs to exactly one entry. Concatenating `text` fields
 must reproduce the source exactly, including Unicode, blank lines, and any final
 newline. References must be in bounds and point backward to primary entries,
